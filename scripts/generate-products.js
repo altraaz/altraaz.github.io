@@ -241,7 +241,14 @@ function renderProductPage(product, allProducts) {
       shippingDetails: {
         '@type': 'OfferShippingDetails',
         shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'KWD' },
-        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'KW' }
+        shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'KW' },
+        // مدة التوصيل مطابقة لصفحة التوصيل والدفع: من 1 إلى 3 أيام عمل إجمالاً
+        // (تجهيز 0–1 يوم + نقل 1–2 يوم)
+        deliveryTime: {
+          '@type': 'ShippingDeliveryTime',
+          handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+          transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 2, unitCode: 'DAY' }
+        }
       },
       // القطع مفصّلة حسب الطلب فلا تُسترجع؛ عيوب التصنيع تُعالج على حساب المحل (موضّح في صفحة التوصيل والدفع)
       hasMerchantReturnPolicy: {
