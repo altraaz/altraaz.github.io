@@ -23,6 +23,7 @@ const {
   SITE_URL, WHATSAPP_NUMBER, FOCUS_CATEGORIES,
   categoryInfo, isIndexableCategory, categoryHref
 } = require('./site-config.js');
+const { loadPublishedPosts, todayKuwait } = require('./blog.js');
 
 const ROOT = path.join(__dirname, '..');
 const PRODUCTS_JSON = path.join(ROOT, 'products.json');
@@ -37,7 +38,6 @@ const STATIC_SITEMAP_PAGES = [
   'about.html',
   'delivery-payment.html',
   'reviews.html',
-  'blog/index.html',
   'blog/asaar-al-majalis-al-arabiya-fi-al-kuwait.html',
   'blog/al-farq-bayn-isfanj-al-baghli-wal-isfanj-al-aadi.html'
 ];
@@ -451,19 +451,50 @@ function updateHomepage(byCat) {
   const b = html.indexOf(end);
   if (a === -1 || b === -1) {
     console.warn('⚠️ علامات HOME:START/HOME:END غير موجودة في index.html — لم تُحدَّث الرئيسية');
-    return;
+    return false;
   }
   const out = html.slice(0, a + start.length) + renderHomeSections(byCat) + '\n      ' + html.slice(b);
-  fs.writeFileSync(INDEX_PATH, out, 'utf8');
+  return writeIfChanged(INDEX_PATH, out);
 }
 
 // ---------------------------------------------------------------- خريطة الموقع
-function buildSitemap(indexableProducts, indexableCats) {
-  const today = new Date().toISOString().slice(0, 10);
+// تاريخ آخر تعديل المسجّل سابقاً لكل رابط (حتى لا يتغير lastmod إلا عند تغيّر محتوى الصفحة فعلاً)
+function previousLastmods() {
+  const map = {};
+  if (!fs.existsSync(SITEMAP_PATH)) return map;
+  const xml = fs.readFileSync(SITEMAP_PATH, 'utf8');
+  const re = /<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g;
+  let m;
+  while ((m = re.exec(xml))) map[m[1]] = m[2];
+  return map;
+}
+
+// يكتب الملف فقط إذا تغيّر محتواه، ويرجع true عند التغيير
+function writeIfChanged(file, content) {
+  if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === content) return false;
+  fs.writeFileSync(file, content, 'utf8');
+  return true;
+}
+
+function buildSitemap(indexableProducts, indexableCats, changed) {
+  const today = todayKuwait();
+  const prev = previousLastmods();
+  const lastmodFor = (loc, didChange) => (didChange || !prev[loc]) ? today : prev[loc];
   const entries = [];
-  entries.push({ loc: `${SITE_URL}/`, lastmod: today });
-  indexableCats.forEach(cat => entries.push({ loc: `${SITE_URL}/${FOCUS_CATEGORIES[cat].path}`, lastmod: today }));
+  const home = `${SITE_URL}/`;
+  entries.push({ loc: home, lastmod: lastmodFor(home, changed.home) });
+  indexableCats.forEach(cat => {
+    const loc = `${SITE_URL}/${FOCUS_CATEGORIES[cat].path}`;
+    entries.push({ loc, lastmod: lastmodFor(loc, changed.cats.has(cat)) });
+  });
   indexableProducts.forEach(p => entries.push({ loc: productUrl(p) }));
+
+  // المدونة: الصفحة الرئيسية للمدونة + المقالات المنشورة بتاريخ نشرها
+  const posts = loadPublishedPosts();
+  const blogIndex = `${SITE_URL}/blog/index.html`;
+  entries.push(posts.length ? { loc: blogIndex, lastmod: posts[0].publishDate } : { loc: blogIndex });
+  posts.forEach(p => entries.push({ loc: `${SITE_URL}/blog/${p.slug}.html`, lastmod: p.updatedDate || p.publishDate }));
+
   STATIC_SITEMAP_PAGES.forEach(pg => entries.push({ loc: `${SITE_URL}/${pg}` }));
 
   const xml = entries.map(e => `  <url>
@@ -502,18 +533,19 @@ function main() {
     byCat[cat] = products.filter(p => p.category === cat && !p.noindex);
   });
   const indexableCats = [];
+  const changedCats = new Set();
   Object.keys(FOCUS_CATEGORIES).forEach(cat => {
     const dir = path.join(ROOT, FOCUS_CATEGORIES[cat].path);
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), renderCategoryLanding(cat, byCat[cat]), 'utf8');
+    if (writeIfChanged(path.join(dir, 'index.html'), renderCategoryLanding(cat, byCat[cat]))) changedCats.add(cat);
     // قسم بلا أعمال يبقى noindex وخارج الخريطة حتى تُضاف صوره (تجنّباً للصفحات الفارغة)
     if (byCat[cat].length > 0) indexableCats.push(cat);
   });
 
-  updateHomepage(byCat);
+  const homeChanged = updateHomepage(byCat);
 
   const indexableProducts = products.filter(isIndexableProduct);
-  fs.writeFileSync(SITEMAP_PATH, buildSitemap(indexableProducts, indexableCats), 'utf8');
+  fs.writeFileSync(SITEMAP_PATH, buildSitemap(indexableProducts, indexableCats, { home: homeChanged, cats: changedCats }), 'utf8');
 
   const slugMap = {};
   products.forEach(p => { slugMap[p.id] = p.slug; });

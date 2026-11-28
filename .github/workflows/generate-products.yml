@@ -1,8 +1,12 @@
 name: توليد صفحات المنتجات
 
 # يعمل تلقائياً عند أي تعديل على products.json (من لوحة الإدارة أو يدوياً)
+# ويعمل يومياً الساعة 6:20 صباحاً بتوقيت الكويت لنشر مقال المدونة المجدول في يومه
+# (المقالات في scripts/blog-posts/ — مقال كل أسبوع حسب publishDate)
 # ويمكن تشغيله يدوياً من تبويب Actions عبر زر "Run workflow"
 on:
+  schedule:
+    - cron: '20 3 * * *'
   push:
     branches: [main]
     paths:
@@ -10,6 +14,9 @@ on:
       - 'scripts/generate-products.js'
       - 'scripts/slugify.js'
       - 'scripts/site-config.js'
+      - 'scripts/blog.js'
+      - 'scripts/generate-blog.js'
+      - 'scripts/blog-posts/**'
   workflow_dispatch:
 
 # صلاحية الكتابة مطلوبة حتى يستطيع الـ Action رفع الصفحات المولّدة
@@ -34,6 +41,9 @@ jobs:
         with:
           node-version: '20'
 
+      - name: نشر مقالات المدونة التي حان موعدها
+        run: node scripts/generate-blog.js
+
       - name: توليد صفحات المنتجات و sitemap
         run: node scripts/generate-products.js
 
@@ -42,7 +52,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add product/ sitemap.xml product-slugs.json index.html wijar/ screen-decor/ diwaniyat/ naqshat-hafr/ tables/
+          git add product/ blog/ sitemap.xml product-slugs.json index.html wijar/ screen-decor/ diwaniyat/ naqshat-hafr/ tables/
 
           if git diff --cached --quiet; then
             echo "لا توجد تغييرات — لا حاجة لرفع شيء."
@@ -50,5 +60,5 @@ jobs:
           fi
 
           COUNT=$(ls -1 product/*.html 2>/dev/null | wc -l)
-          git commit -m "توليد تلقائي: ${COUNT} صفحة منتج + تحديث sitemap [skip ci]"
+          git commit -m "توليد تلقائي: ${COUNT} صفحة منتج + المدونة + تحديث sitemap [skip ci]"
           git push
