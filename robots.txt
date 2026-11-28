@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+# مصادر المقالات المجدولة وسكربتات التوليد (ليست صفحات للزوار)
+Disallow: /scripts/
 
 Sitemap: https://atrazakw.shop/sitemap.xml
