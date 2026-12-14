@@ -3,11 +3,11 @@
 // generate-products.js
 // يقرأ products.json ويولّد:
 //   - صفحة HTML ثابتة لكل منتج تحت /product/
-//   - صفحة ثابتة لكل قسم من أقسام التركيز (wijar/, screen-decor/, diwaniyat/, naqshat-hafr/, tables/)
+//   - صفحة ثابتة لكل قسم من أقسام التركيز (wijar/, screen-decor/, diwaniyat/, naqshat-hafr/, sajad/, tables/)
 //   - أقسام الصفحة الرئيسية داخل index.html (بين علامتي HOME:START و HOME:END)
 //   - sitemap.xml (يضم فقط الصفحات المستهدفة في جوجل)
 //
-// منتجات السجاد العادي والكنب والستائر تُولَّد صفحاتها للزوار مع noindex
+// منتجات الكنب والستائر تُولَّد صفحاتها للزوار مع noindex
 // ولا تدخل خريطة الموقع (انظر scripts/site-config.js).
 //
 // الاستخدام:  node scripts/generate-products.js
@@ -21,7 +21,7 @@ const path = require('path');
 const { slugify } = require('./slugify.js');
 const {
   SITE_URL, WHATSAPP_NUMBER, FOCUS_CATEGORIES,
-  categoryInfo, isIndexableCategory, categoryHref
+  categoryInfo, isIndexableCategory, categoryHref, defaultPriceUnit
 } = require('./site-config.js');
 const { loadPublishedPosts, todayKuwait } = require('./blog.js');
 
@@ -69,7 +69,7 @@ function displayPrice(price, unit) {
 }
 
 // وحدات التسعير المدعومة في البيانات المنظّمة (UN/CEFACT)
-const UNIT_CODES = { 'للمتر': 'MTR', 'للمتر المربع': 'MTK' };
+const UNIT_CODES = { 'للمتر': 'MTR', 'للمتر الطولي': 'MTR', 'للمتر المربع': 'MTK' };
 
 function productUrl(p) {
   return `${SITE_URL}/product/${p.slug}.html`;
@@ -144,7 +144,7 @@ function footerHtml() {
       <a href="/about.html">من نحن</a><span>·</span><a href="/delivery-payment.html">التوصيل والدفع</a><span>·</span><a href="/reviews.html">آراء العملاء</a><span>·</span><a href="/blog/index.html">المدونة</a>
     </p>
     <p class="footer-links">
-      منتجات أخرى: <a href="/category.html?cat=sajad">سجاد</a><span>·</span><a href="/category.html?cat=kanab">كنب</a><span>·</span><a href="/category.html?cat=sitar">ستائر</a>
+      منتجات أخرى: <a href="/category.html?cat=kanab">كنب</a><span>·</span><a href="/category.html?cat=sitar">ستائر</a>
     </p>
   </footer>`;
 }
@@ -519,6 +519,9 @@ function main() {
 
   // الرابط ثابت: إذا كان للمنتج slug محفوظ يبقى كما هو حتى لو تغيّر اسمه
   products.forEach(p => { p.slug = p.slug || slugify(p.name, p.id); });
+  // المنتج المضاف من لوحة الإدارة بدون وحدة سعر يأخذ وحدة قسمه (مثلاً «للمتر الطولي» للسجاد)
+  // حتى يطابق السعر المعروض السعر في البيانات المنظّمة
+  products.forEach(p => { if (!p.priceUnit && defaultPriceUnit(p.category)) p.priceUnit = defaultPriceUnit(p.category); });
 
   // صفحات المنتجات
   if (fs.existsSync(OUTPUT_DIR)) fs.rmSync(OUTPUT_DIR, { recursive: true, force: true });
