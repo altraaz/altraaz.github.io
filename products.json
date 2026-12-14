@@ -1,15 +1,17 @@
 [
   {
     "id": 5,
-    "name": "سجاد تركي سميك",
+    "name": "سجاد تركي سميك 28 مم للغرف والصالات",
     "price": "13",
     "category": "sajad",
-    "description": "سماكة 28 مم \nضغط خيط عالي \nخدمة تركيب و توصيل",
+    "description": "سجاد تركي سادة بسماكة 28 مم وضغط خيط عالي، من لوحتي عينات بألوان الكريمي والبيج والرمادي والبني والأزرق. مناسب لغرف النوم والصالات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662527343_0_0ll48.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662527343_0_0ll48.jpg",
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662530990_1_babs8.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "5-sjad-trky-smyk"
   },
   {
     "id": 6,
@@ -77,47 +79,55 @@
   },
   {
     "id": 10,
-    "name": "سجاد تركي",
+    "name": "سجاد غرف نوم تركي سادة - مجموعة مراكش",
     "price": "13",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي درجة الاولى",
+    "description": "سجاد تركي سادة لغرف النوم من مجموعة مراكش بعشرة ألوان: الكريمي والبيج والبني والزيتي والرمادي والرمادي المزرق. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786670621366_0_ccqut.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786670621366_0_ccqut.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "10-sjad-trky"
   },
   {
     "id": 11,
-    "name": "سجاد تركي",
+    "name": "سجاد صالة بيج بنقشة حفر بنية",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب وتفاصيل جميع انواع السجاد",
+    "description": "سجاد صالة بيج بنقشة حفر بنية كبيرة حول طاولة الوسط، منفذ في صالة جلوس بكنب كريمي. تُعدَّل النقشة ولونها حسب ذوقك، ويُفصَّل حسب مقاس الصالة مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836197659_0_eyr3h.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836197659_0_eyr3h.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "11-sjad-trky"
   },
   {
     "id": 12,
-    "name": "سجاد تركي",
+    "name": "سجاد صالات مطبوع بنقشة ورود",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب وتفاصيل جميع انواع السجاد",
+    "description": "سجاد مطبوع للصالات وغرف الجلوس بنقشة ورود وأغصان على خطوط طولية، بأرضيات البيج والرمادي والأزرق الفاتح والكحلي والأبيض. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836254834_0_kgf5e.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836254834_0_kgf5e.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "12-sjad-trky"
   },
   {
     "id": 13,
-    "name": "سجاد الكوري",
+    "name": "سجاد كوري مطبوع بورود كحلية وذهبية",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب وتفصيل جميع انواع السجاد",
+    "description": "سجاد كوري مطبوع بأرضية كريمية مخططة وورود كبيرة بألوان الكحلي والبني والذهبي والأزرق، مناسب للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836315762_0_lh2yw.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836315762_0_lh2yw.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "13-sjad-alkwry"
   },
   {
     "id": 14,
@@ -400,190 +410,224 @@
   },
   {
     "id": 39,
-    "name": "سجاد تركي",
+    "name": "سجاد غرف بنسيج حلقات بارز",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد بنسيج حلقات بارز وملمس محبب، بألوان الأبيض والكريمي والبيج والرمادي كما في لوحة العينات. مناسب لغرف النوم والممرات ويُخفي أثر المشي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844457568_0_fahd4.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844457568_0_fahd4.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "39-sjad-trky"
   },
   {
     "id": 40,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة ناعم - مجموعة S-100",
     "price": "12",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة ناعم من مجموعة S-100 بألوان الكريمي والبيج والجملي والبني والرمادي والرمادي الداكن، لغرف النوم والصالات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844519514_0_8u0f1.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844519514_0_8u0f1.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "40-sjad-trky"
   },
   {
     "id": 41,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة بالرمادي والعنابي والخردلي",
     "price": "12",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة بألوان الرمادي والبيج والذهبي والعنابي والخردلي. الألوان الهادئة لغرف النوم، والعنابي والخردلي للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844568383_0_htxah.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844568383_0_htxah.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "41-sjad-trky"
   },
   {
     "id": 42,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة - مجموعة AL",
     "price": "12",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة ناعم من مجموعة AL بألوان الأبيض والوردي الترابي والرمادي والكريمي والرمادي المخضر والبيج، مناسب لغرف النوم. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844610585_0_6ny8f.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844610585_0_6ny8f.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "42-sjad-trky"
   },
   {
     "id": 43,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة بالأخضر والأزرق والخردلي",
     "price": "12",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة بألوان الأخضر الزيتي والأزرق والخردلي إلى جانب البيج والرمادي والبني، مناسب لغرف الجلوس وغرف الأطفال. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844650590_0_yt8z5.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844650590_0_yt8z5.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "43-sjad-trky"
   },
   {
     "id": 44,
-    "name": "سجاد تركي",
+    "name": "سجاد غرف تركي سادة بألوان ترابية",
     "price": "12",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة لغرف النوم بألوان ترابية: البيج والبني والجملي والرمادي، ومعها الأزرق والعنابي والذهبي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844687315_0_ac2i0.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844687315_0_ac2i0.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "44-sjad-trky"
   },
   {
     "id": 45,
-    "name": "سجاد تركي",
+    "name": "سجاد غرف أطفال سادة بألوان الأزرق والأحمر",
     "price": "13",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد سادة لغرف الأطفال بألوان الأزرق الملكي والأحمر والبنفسجي والفيروزي، ومعها البني والرمادي والجملي والذهبي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844732465_0_2c6t2.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844732465_0_2c6t2.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "45-sjad-trky"
   },
   {
     "id": 46,
-    "name": "سجاد تركي",
+    "name": "سجاد صالات تركي سادة كثيف",
     "price": "13",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة كثيف للصالات بألوان البيج والكريمي والرمادي والبني والأزرق والأخضر والخردلي، كما في لوحة العينات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844778211_0_k4xts.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844778211_0_k4xts.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "46-sjad-trky"
   },
   {
     "id": 47,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة بالرمادي والأخضر الداكن",
     "price": "13",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة بألوان الرمادي والأخضر الداكن والرمادي المزرق، ومعها البني والبيج والكريمي، مناسب للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844814526_0_cep4r.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844814526_0_cep4r.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "47-sjad-trky"
   },
   {
     "id": 48,
-    "name": "سجاد تركي",
+    "name": "سجاد غرف نوم تركي بألوان البيج والرمادي",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي ناعم لغرف النوم بدرجات البيج والرمادي الفاتح والرمادي الداكن والموكا، من مجموعة 8957–8966. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844859830_0_6x6xv.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844859830_0_6x6xv.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "48-sjad-trky"
   },
   {
     "id": 49,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة - مجموعة JD",
     "price": "14",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة من مجموعة JD بألوان البيج والكريمي والرمادي الداكن والأسود والذهبي، مناسب للصالات وغرف النوم. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844894902_0_vv0ec.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844894902_0_vv0ec.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "49-sjad-trky"
   },
   {
     "id": 50,
-    "name": "سجاد تركي",
+    "name": "سجاد صالات سادة بالعنابي والأزرق والأخضر",
     "price": "14",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد سادة للصالات بألوان العنابي والأزرق والأخضر والرمادي المزرق، ومعها البني والرمادي والبيج. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844932298_0_cvgd0.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844932298_0_cvgd0.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "50-sjad-trky"
   },
   {
     "id": 51,
-    "name": "سجاد تركي",
+    "name": "سجاد تركي سادة بالكحلي والبيج",
     "price": "14",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد تركي سادة بألوان الكحلي والبيج والكريمي والرمادي والبني، مناسب لغرف النوم والصالات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844976325_0_l54dj.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844976325_0_l54dj.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "51-sjad-trky"
   },
   {
     "id": 52,
-    "name": "سجاد تركي",
+    "name": "سجاد صالات مطبوع بنقشة رخامية",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد مطبوع للصالات بنقشة رخامية بألوان الأبيض والرمادي والأزرق الفاتح والأسود، يناسب الصالات ذات الأرضيات الرخامية والكنب الفاتح. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845027042_0_36nzh.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845027042_0_36nzh.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "52-sjad-trky"
   },
   {
     "id": 53,
-    "name": "سجاد تركي",
+    "name": "سجاد مطبوع بزخرفة أوراق دمشقية",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد مطبوع بزخرفة أوراق دمشقية بألوان الرمادي والأبيض والأزرق والأسود والبيج، مناسب للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845074877_0_gvow6.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845074877_0_gvow6.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "53-sjad-trky"
   },
   {
     "id": 54,
-    "name": "سجاد تركي",
+    "name": "سجاد غرف مطبوع بورود وخطوط طولية",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد مطبوع لغرف النوم والجلوس بورود صغيرة على خطوط طولية، بأرضيات البيج والرمادي والأزرق والكحلي والكريمي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845122598_0_07auw.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845122598_0_07auw.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "54-sjad-trky"
   },
   {
     "id": 55,
-    "name": "سجاد تركي",
+    "name": "سجاد صالات مطبوع بنقشة تموجات",
     "price": "15",
     "category": "sajad",
-    "description": "تركيب جميع أنواع السجاد التركي \n\nسادة \n\nنكشات حفر  :على طلب",
+    "description": "سجاد مطبوع للصالات بنقشة تموجات ودوائر بألوان البيج والرمادي والكحلي مع خطوط بنية وبرتقالية. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
     "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845158324_0_30mbz.jpg",
     "images": [
       "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845158324_0_30mbz.jpg"
-    ]
+    ],
+    "priceUnit": "للمتر الطولي",
+    "slug": "55-sjad-trky"
   },
   {
     "id": 56,
