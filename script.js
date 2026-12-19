@@ -288,7 +288,7 @@ function productCard(p) {
         <h3 class="product-name">${escapeHtml(p.name)}</h3>
         <p class="product-desc">${escapeHtml(p.description || '')}</p>
         <div class="product-footer">
-          <span class="product-price">${escapeHtml(/^[\d.]+$/.test(String(p.price).trim()) ? p.price + ' د.ك' : p.price)}</span>
+          <span class="product-price">${escapeHtml(/^[\d.]+$/.test(String(p.price).trim()) ? p.price + ' د.ك' : p.price)}${p.priceUnit ? ' ' + escapeHtml(p.priceUnit) : ''}</span>
           <a href="${whatsappLink('مرحباً الطراز الأصيل، أريد الاستفسار عن: ' + p.name)}"
              target="_blank" rel="noopener" class="whatsapp-btn">
             📱 واتساب
