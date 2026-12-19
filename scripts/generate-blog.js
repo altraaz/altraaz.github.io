@@ -135,7 +135,7 @@ ${JSON.stringify(schema, null, 2)}
   <!-- الهيدر -->
   <header class="header">
     <div class="header-inner">
-      <a href="../index.html" class="logo">
+      <a href="/" class="logo">
         ${LOGOS}
       </a>
       <nav class="nav-links">
@@ -147,9 +147,9 @@ ${Object.values(FOCUS_CATEGORIES).map(c => `        <a href="/${c.path}">${c.lab
 
   <div class="container static-page">
     <nav class="breadcrumb" aria-label="مسار التصفح">
-      <a href="../index.html">الرئيسية</a>
+      <a href="/">الرئيسية</a>
       <span>/</span>
-      <a href="index.html">المدونة</a>
+      <a href="/blog/index.html">المدونة</a>
       <span>/</span>
       <span aria-current="page">${escapeHtml(post.title)}</span>
     </nav>
@@ -157,7 +157,7 @@ ${Object.values(FOCUS_CATEGORIES).map(c => `        <a href="/${c.path}">${c.lab
     <section class="static-hero">
       <h1>${escapeHtml(post.title)}</h1>
     </section>
-    <p class="article-meta">📅 <time datetime="${post.publishDate}">${arabicDate(post.publishDate)}</time> · ${info.icon} ${escapeHtml(info.label)}</p>
+    <p class="article-meta">📅 <time datetime="${post.publishDate}">${arabicDate(post.publishDate)}</time>${post.updatedDate ? ` · آخر تحديث <time datetime="${post.updatedDate}">${arabicDate(post.updatedDate)}</time>` : ''} · ${info.icon} ${escapeHtml(info.label)}</p>
 ${figure}
 
     <div class="static-block article-body">
@@ -189,7 +189,7 @@ ${relatedHtml}
     <p style="margin-top:5px; font-size:0.8rem;">للطلب والاستفسار: <a href="#" data-whatsapp-link>واتساب</a></p>
     <p style="margin-top:4px; font-size:0.75rem; opacity:0.65;">📍 الضجيج - مجمع غاليريا، الكويت</p>
     <p class="footer-links">
-      <a href="../about.html">من نحن</a><span>·</span><a href="../delivery-payment.html">التوصيل والدفع</a><span>·</span><a href="../reviews.html">آراء العملاء</a><span>·</span><a href="index.html">المدونة</a>
+      <a href="/about.html">من نحن</a><span>·</span><a href="/delivery-payment.html">التوصيل والدفع</a><span>·</span><a href="/blog/index.html">المدونة</a>
     </p>
   </footer>
 

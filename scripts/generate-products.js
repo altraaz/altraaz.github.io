@@ -20,7 +20,7 @@ const fs = require('fs');
 const path = require('path');
 const { slugify } = require('./slugify.js');
 const {
-  SITE_URL, WHATSAPP_NUMBER, FOCUS_CATEGORIES,
+  SITE_URL, WHATSAPP_NUMBER, FOCUS_CATEGORIES, HOME_PRICES,
   categoryInfo, isIndexableCategory, categoryHref, defaultPriceUnit
 } = require('./site-config.js');
 const { loadPublishedPosts, todayKuwait } = require('./blog.js');
@@ -36,11 +36,10 @@ const DEFAULT_IMAGE = `${SITE_URL}/images/brand/logo.png`;
 const BRAND = 'الطراز الأصيل';
 
 // صفحات ثابتة تدخل خريطة الموقع (مقالات السجاد التركي والستائر مستبعدة لأنها خارج تركيز الموقع)
+// (التاريخ يُحدَّث يدوياً عند تعديل محتوى الصفحة)
 const STATIC_SITEMAP_PAGES = [
-  'about.html',
-  'delivery-payment.html',
-  'blog/asaar-al-majalis-al-arabiya-fi-al-kuwait.html',
-  'blog/al-farq-bayn-isfanj-al-baghli-wal-isfanj-al-aadi.html'
+  { path: 'about.html', lastmod: '2026-12-20' },
+  { path: 'delivery-payment.html', lastmod: '2026-12-20' }
 ];
 
 // ---------------------------------------------------------------- أدوات
@@ -158,7 +157,7 @@ function footerHtml() {
     <p style="margin-top:4px; font-size:0.75rem; opacity:0.65;">📍 الضجيج - مجمع غاليريا، الكويت</p>
     <p style="margin-top:5px; font-size:0.8rem;">للطلب والاستفسار: <a href="${wa}" target="_blank" rel="noopener">واتساب</a></p>
     <p class="footer-links">
-      <a href="/about.html">من نحن</a><span>·</span><a href="/delivery-payment.html">التوصيل والدفع</a><span>·</span><a href="/reviews.html">آراء العملاء</a><span>·</span><a href="/blog/index.html">المدونة</a>
+      <a href="/about.html">من نحن</a><span>·</span><a href="/delivery-payment.html">التوصيل والدفع</a><span>·</span><a href="/blog/index.html">المدونة</a>
     </p>
     <p class="footer-links">
       منتجات أخرى: <a href="/category.html?cat=kanab">كنب</a><span>·</span><a href="/category.html?cat=sitar">ستائر</a>
@@ -484,8 +483,8 @@ ${headCommon({ title: c.title, description: c.description, canonical: url, ogTyp
 }
 
 // ---------------------------------------------------------------- الصفحة الرئيسية
-function renderHomeSections(byCat) {
-  return Object.entries(FOCUS_CATEGORIES).map(([cat, c], i) => {
+function renderHomeSections(byCat, posts) {
+  const sections = Object.entries(FOCUS_CATEGORIES).map(([cat, c], i) => {
     const items = byCat[cat];
     const body = items.length
       ? `<div class="cat-preview-grid">${items.slice(-4).reverse().map(p => thumbCard(p, i === 0)).join('')}
@@ -500,9 +499,25 @@ function renderHomeSections(byCat) {
         ${body}
       </section>`;
   }).join('\n');
+  return sections + `
+
+      <section class="landing-text">
+        <h2>الأسعار</h2>
+        <dl class="product-specs">
+          ${HOME_PRICES.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n          ')}
+        </dl>
+        <p style="margin-top:0.9rem;">السعر النهائي يتأكد بعد أخذ المقاس واختيار التصميم. التوصيل والتركيب مجاني داخل الكويت، والدفع كاش عند الاستلام.</p>
+      </section>
+
+      <section class="landing-text">
+        <h2>أدلة قبل الطلب</h2>
+        <ul>
+          ${posts.slice(0, 7).map(p => `<li><a href="/blog/${p.slug}.html">${escapeHtml(p.title)}</a></li>`).join('\n          ')}
+        </ul>
+      </section>`;
 }
 
-function updateHomepage(byCat) {
+function updateHomepage(byCat, posts) {
   const html = fs.readFileSync(INDEX_PATH, 'utf8');
   const start = '<!-- HOME:START -->';
   const end = '<!-- HOME:END -->';
@@ -512,7 +527,7 @@ function updateHomepage(byCat) {
     console.warn('⚠️ علامات HOME:START/HOME:END غير موجودة في index.html — لم تُحدَّث الرئيسية');
     return false;
   }
-  const out = html.slice(0, a + start.length) + renderHomeSections(byCat) + '\n      ' + html.slice(b);
+  const out = html.slice(0, a + start.length) + renderHomeSections(byCat, posts) + '\n      ' + html.slice(b);
   return writeIfChanged(INDEX_PATH, out);
 }
 
@@ -554,10 +569,10 @@ function buildSitemap(indexableProducts, indexableCats, changed) {
   // المدونة: الصفحة الرئيسية للمدونة + المقالات المنشورة بتاريخ نشرها
   const posts = loadPublishedPosts();
   const blogIndex = `${SITE_URL}/blog/index.html`;
-  entries.push(posts.length ? { loc: blogIndex, lastmod: posts[0].publishDate } : { loc: blogIndex });
+  entries.push(posts.length ? { loc: blogIndex, lastmod: posts.map(p => p.updatedDate || p.publishDate).sort().pop() } : { loc: blogIndex });
   posts.forEach(p => entries.push({ loc: `${SITE_URL}/blog/${p.slug}.html`, lastmod: p.updatedDate || p.publishDate }));
 
-  STATIC_SITEMAP_PAGES.forEach(pg => entries.push({ loc: `${SITE_URL}/${pg}` }));
+  STATIC_SITEMAP_PAGES.forEach(pg => entries.push({ loc: `${SITE_URL}/${pg.path}`, lastmod: pg.lastmod }));
 
   const xml = entries.map(e => `  <url>
     <loc>${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ''}${(e.images || []).map(u => `\n    <image:image><image:loc>${u}</image:loc></image:image>`).join('')}
@@ -617,7 +632,7 @@ function main() {
     if (byCat[cat].length > 0) indexableCats.push(cat);
   });
 
-  const homeChanged = updateHomepage(byCat);
+  const homeChanged = updateHomepage(byCat, posts);
 
   const indexableProducts = products.filter(isIndexableProduct);
   fs.writeFileSync(SITEMAP_PATH, buildSitemap(indexableProducts, indexableCats, { home: homeChanged, cats: changedCats, products: changedProducts }), 'utf8');
