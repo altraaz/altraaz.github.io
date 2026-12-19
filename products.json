@@ -4,1412 +4,2092 @@
     "name": "سجاد تركي سميك 28 مم للغرف والصالات",
     "price": "13",
     "category": "sajad",
-    "description": "سجاد تركي سادة بسماكة 28 مم وضغط خيط عالي، من لوحتي عينات بألوان الكريمي والبيج والرمادي والبني والأزرق. مناسب لغرف النوم والصالات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662527343_0_0ll48.jpg",
+    "description": "سجاد تركي سادة بسماكة 28 مم وضغط خيط عالٍ، من لوحتي أصيل وأركان. السماكة تعطي أرضية لينة تحت القدم وتخفف صوت المشي، لذلك يُطلب لغرف النوم والصالات العائلية. قس المسافة تحت الباب قبل الطلب لأن السجاد السميك يرفع الأرضية.",
+    "image": "https://atrazakw.shop/images/product_1786662527343_0_0ll48.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662527343_0_0ll48.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662530990_1_babs8.jpg"
+      "https://atrazakw.shop/images/product_1786662527343_0_0ll48.jpg",
+      "https://atrazakw.shop/images/product_1786662530990_1_babs8.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "5-sjad-trky-smyk"
+    "slug": "5-sjad-trky-smyk",
+    "specs": {
+      "النوع": "سادة سميك 28 مم",
+      "الألوان": "كريمي وبيج ورمادي فاتح وداكن وبني وأزرق",
+      "أرقام العينات": "9213–9219 و1112 و8284",
+      "يناسب": "غرف النوم والصالات"
+    }
   },
   {
     "id": 6,
-    "name": "كنب قنفه مودرن",
+    "name": "كنب مجلس بيج بقطع منفصلة وطاولات خشب",
     "price": "35",
     "category": "kanab",
-    "description": "كنب مودرن مميز \nاسفنج البغلي \nخام تركي",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662736979_0_6wcy4.jpg",
+    "description": "كنب مجلس بقطع طويلة ومساند جانبية منحنية على أرجل قصيرة، معه طاولات خشبية بين المقاعد ومقعد طويل بلا ظهر بقاعدتين من الخشب. القماش بيج فاتح مائل للوردي.",
+    "image": "https://atrazakw.shop/images/product_1786662736979_0_6wcy4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662736979_0_6wcy4.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786662736979_0_6wcy4.jpg"
+    ],
+    "slug": "6-knb-qnfh-mwdrn",
+    "specs": {
+      "الشكل": "قطع منفصلة مع مقعد طويل",
+      "اللون": "بيج مائل للوردي",
+      "الحشوة": "إسفنج البغلي",
+      "القماش": "تركي"
+    }
   },
   {
     "id": 7,
-    "name": "تفصيل مساند ظهر للديوانيات",
+    "name": "مساند ظهر للديوانية بإسفنج البغلي وشريط خشب",
     "price": "22",
     "category": "diwaniya",
-    "description": "مساند ظهر للجلسات الأرضية في الديوانيات بإسفنج البغلي، تُفصَّل حسب طول الجدار واللون المطلوب.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662832105_0_uk0c1.jpg",
+    "description": "مساند ظهر للديوانية بإسفنج البغلي، موصولة على امتداد الجدران، يعلوها شريط خشبي داكن يحمي الجدار من الاحتكاك. بين الجالسين تكايات يد بلون المساند على قواعد خشبية. الصورة لديوانية فُرشت بسجاد كحلي بنقشة وسطية كريمية. تُفصَّل المساند حسب طول كل جدار ولون القماش الذي تختاره.",
+    "image": "https://atrazakw.shop/images/product_1786662832105_0_uk0c1.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786662832105_0_uk0c1.jpg"
+      "https://atrazakw.shop/images/product_1786662832105_0_uk0c1.jpg"
     ],
-    "slug": "7-tfsyl-msand-zhr-dykwr"
+    "slug": "7-tfsyl-msand-zhr-dykwr",
+    "specs": {
+      "النوع": "مساند ظهر مع تكايات يد",
+      "الحشوة": "إسفنج البغلي",
+      "الإضافة": "شريط خشبي أعلى المساند",
+      "يناسب": "الجلسات الأرضية في الديوانيات"
+    }
   },
   {
     "id": 8,
     "name": "سجاد ديوانية بنقشة حفر وسطية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد للديوانيات بنقشة حفر يدوي في الوسط، بعدة تصاميم وألوان كما في الصور. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667809730_0_66rl0.jpg",
+    "description": "سبعة أعمال لسجاد بنقشة وسطية محفورة: نقشة مدببة بالكحلي والكريمي والذهبي على أرضية رمادية، ونقشة بيضاء على أرضية بنية، ونقشة ذهبية على رمادي داكن، وقطعة بيضاوية رمادية بإطار متشابك لصالة. قارن بينها لتختار حجم النقشة بالنسبة إلى المكان.",
+    "image": "https://atrazakw.shop/images/product_1786667809730_0_66rl0.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667809730_0_66rl0.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667813458_1_lpmmw.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667815627_2_ficw3.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667818369_3_lqpws.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667820716_4_sm698.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667822794_5_luy3u.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667824915_6_mwxbg.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786667827482_7_qw5pb.jpg"
+      "https://atrazakw.shop/images/product_1786667809730_0_66rl0.jpg",
+      "https://atrazakw.shop/images/product_1786667815627_2_ficw3.jpg",
+      "https://atrazakw.shop/images/product_1786667818369_3_lqpws.jpg",
+      "https://atrazakw.shop/images/product_1786667820716_4_sm698.jpg",
+      "https://atrazakw.shop/images/product_1786667822794_5_luy3u.jpg",
+      "https://atrazakw.shop/images/product_1786667824915_6_mwxbg.jpg",
+      "https://atrazakw.shop/images/product_1786667827482_7_qw5pb.jpg"
     ],
     "slug": "8-sjad-altrky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي وبيج وبني حسب الصورة",
+      "ألوان النقشة": "كحلي وكريمي وذهبي وأبيض",
+      "نوع النقشة": "وسطية مدببة أو بيضاوية",
+      "يناسب": "الديوانيات والصالات"
+    }
   },
   {
     "id": 9,
-    "name": "تجهيز ديوانية بجلسات أرضية وسجاد منقوش",
+    "name": "تجهيز ديوانية وخيام بجلسات أرضية وسجاد منقوش",
     "price": "12",
     "category": "diwaniya",
-    "description": "تجهيز ديوانيات كاملة: جلسات أرضية ومساند بإسفنج البغلي مع سجاد بنقشات حفر، حسب مقاس الديوانية.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668368135_0_ig6ey.jpg",
+    "description": "نماذج من ديوانيات جهزناها بجلسات أرضية ومساند بإسفنج البغلي مع سجاد بنقشات حفر: أرضيات رمادية وكحلية وبيج، ونقشات وسطية دائرية ومدببة. بين الصور أيضاً تجهيز خيام من بيت الشعر بالمساند والفرش للبر. أرسل مقاس ديوانيتك أو خيمتك ورقم الصورة الأقرب لذوقك.",
+    "image": "https://atrazakw.shop/images/product_1786668368135_0_ig6ey.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668368135_0_ig6ey.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668379632_1_atuzv.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668393253_2_alg29.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668400730_3_thjs3.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668410866_4_zlnhj.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668426025_5_7jwbc.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668441303_6_r5shk.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668457983_7_g6kvm.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668469639_8_7lkq5.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786668485614_9_k8b2s.jpg"
+      "https://atrazakw.shop/images/product_1786668368135_0_ig6ey.jpg",
+      "https://atrazakw.shop/images/product_1786668379632_1_atuzv.jpg",
+      "https://atrazakw.shop/images/product_1786668393253_2_alg29.jpg",
+      "https://atrazakw.shop/images/product_1786668400730_3_thjs3.jpg",
+      "https://atrazakw.shop/images/product_1786668410866_4_zlnhj.jpg",
+      "https://atrazakw.shop/images/product_1786668426025_5_7jwbc.jpg",
+      "https://atrazakw.shop/images/product_1786668441303_6_r5shk.jpg",
+      "https://atrazakw.shop/images/product_1786668457983_7_g6kvm.jpg",
+      "https://atrazakw.shop/images/product_1786668469639_8_7lkq5.jpg",
+      "https://atrazakw.shop/images/product_1786668485614_9_k8b2s.jpg"
     ],
-    "slug": "9-mjals-alkwyt"
+    "slug": "9-mjals-alkwyt",
+    "specs": {
+      "يشمل": "جلسات أرضية ومساند وسجاد",
+      "الحشوة": "إسفنج البغلي",
+      "أماكن التجهيز": "ديوانيات البيوت وخيام البر",
+      "الصور": "عشرة أعمال بألوان مختلفة"
+    }
   },
   {
     "id": 10,
     "name": "سجاد غرف نوم تركي سادة - مجموعة مراكش",
     "price": "13",
     "category": "sajad",
-    "description": "سجاد تركي سادة لغرف النوم من مجموعة مراكش بعشرة ألوان: الكريمي والبيج والبني والزيتي والرمادي والرمادي المزرق. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786670621366_0_ccqut.jpg",
+    "description": "لوحة مراكش: سجاد سادة بخيط خشن الملمس قليلاً ولون متدرج من داخله، بعشرة ألوان هادئة. اللون المتدرج يخفي آثار المشي أكثر من اللون الواحد الصافي، فيصلح لغرفة نوم تُستخدم للجلوس أيضاً.",
+    "image": "https://atrazakw.shop/images/product_1786670621366_0_ccqut.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786670621366_0_ccqut.jpg"
+      "https://atrazakw.shop/images/product_1786670621366_0_ccqut.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "10-sjad-trky"
+    "slug": "10-sjad-trky",
+    "specs": {
+      "النوع": "سادة بلون متدرج",
+      "الألوان": "كريمي وبيج وبني وزيتي ورمادي وأزرق رمادي",
+      "أرقام العينات": "301–308 و312 و313",
+      "يناسب": "غرف النوم"
+    }
   },
   {
     "id": 11,
     "name": "سجاد صالة بيج بنقشة حفر بنية",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد صالة بيج بنقشة حفر بنية كبيرة حول طاولة الوسط، منفذ في صالة جلوس بكنب كريمي. تُعدَّل النقشة ولونها حسب ذوقك، ويُفصَّل حسب مقاس الصالة مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836197659_0_eyr3h.jpg",
+    "description": "قطعة بيج بزوايا بنية ملتفة ومفرّغة تحت طاولة زجاجية، في صالة بكنب كريمي وأرضية رخامية. العمل نفسه موصوف بالتفصيل في قسم نقشات الحفر اليدوي مع خيارات الألوان.",
+    "image": "https://atrazakw.shop/images/product_1786836197659_0_eyr3h.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836197659_0_eyr3h.jpg"
+      "https://atrazakw.shop/images/product_1786836197659_0_eyr3h.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "11-sjad-trky"
+    "slug": "11-sjad-trky",
+    "specs": {
+      "النوع": "قطعة محفورة يدوياً",
+      "الألوان": "بيج وبني",
+      "يناسب": "الصالات بأرضية رخامية"
+    },
+    "canonicalOf": 138
   },
   {
     "id": 12,
     "name": "سجاد صالات مطبوع بنقشة ورود",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد مطبوع للصالات وغرف الجلوس بنقشة ورود وأغصان على خطوط طولية، بأرضيات البيج والرمادي والأزرق الفاتح والكحلي والأبيض. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836254834_0_kgf5e.jpg",
+    "description": "سجاد بنقشة ورود كبيرة وأغصان على خطوط طولية رفيعة، بستة ألوان للأرضية في مجموعة واحدة: من البيج الذهبي الهادئ إلى الكحلي بورود برتقالية. للغرفة الصغيرة اختر الأرضية الفاتحة، وللصالة الواسعة يتحمل المكان الكحلي.",
+    "image": "https://atrazakw.shop/images/product_1786836254834_0_kgf5e.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836254834_0_kgf5e.jpg"
+      "https://atrazakw.shop/images/product_1786836254834_0_kgf5e.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "12-sjad-trky"
+    "slug": "12-sjad-trky",
+    "specs": {
+      "النوع": "مطبوع بورود وخطوط",
+      "الألوان": "بيج ذهبي ورمادي وأزرق فاتح وكحلي وأبيض",
+      "أرقام العينات": "مجموعة 1026",
+      "يناسب": "الصالات وغرف الجلوس"
+    }
   },
   {
     "id": 13,
     "name": "سجاد كوري مطبوع بورود كحلية وذهبية",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد كوري مطبوع بأرضية كريمية مخططة وورود كبيرة بألوان الكحلي والبني والذهبي والأزرق، مناسب للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836315762_0_lh2yw.jpg",
+    "description": "سجاد كوري بأرضية كريمية مخططة، وعليها ورود كبيرة متباعدة بالكحلي والذهبي والبني والأزرق. المسافات بين الورود تُبقي الأرضية الفاتحة ظاهرة، فتبدو النقشة أخف من السجاد المورّد المزدحم.",
+    "image": "https://atrazakw.shop/images/product_1786836315762_0_lh2yw.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836315762_0_lh2yw.jpg"
+      "https://atrazakw.shop/images/product_1786836315762_0_lh2yw.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "13-sjad-alkwry"
+    "slug": "13-sjad-alkwry",
+    "specs": {
+      "النوع": "كوري بورود كبيرة",
+      "الألوان": "كريمي بورود كحلية وذهبية وبنية",
+      "يناسب": "الصالات وغرف الجلوس"
+    }
   },
   {
     "id": 14,
-    "name": "كنب الكويت",
+    "name": "كنب مودرن بقطع قابلة للترتيب",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836493416_0_d4vdo.jpg",
+    "description": "كنب من وحدات مربعة يمكن ترتيبها على شكل زاوية أو صف واحد، بقماش منسوج بألوان ممزوجة وحواف سوداء محددة. الجلسة عريضة بلا أرجل ظاهرة.",
+    "image": "https://atrazakw.shop/images/product_1786836493416_0_d4vdo.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836493416_0_d4vdo.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836493416_0_d4vdo.jpg"
+    ],
+    "slug": "14-knb-alkwyt",
+    "specs": {
+      "الشكل": "وحدات منفصلة",
+      "اللون": "بيج ممزوج بحواف سوداء",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 15,
-    "name": "كنب الكويت",
+    "name": "كنب طويل بيج مع شيزلونج وبوف",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836532349_0_fv4sz.jpg",
+    "description": "كنب بطول الجدار ينتهي بجلسة ممدودة، ومعه بوف مستطيل من القماش نفسه. المخدات الخلفية متحركة، والقماش بيج محبب الملمس.",
+    "image": "https://atrazakw.shop/images/product_1786836532349_0_fv4sz.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836532349_0_fv4sz.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836532349_0_fv4sz.jpg"
+    ],
+    "slug": "15-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم مع شيزلونج وبوف",
+      "اللون": "بيج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 16,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية بيج كبير مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836574732_0_kamvc.jpg",
+    "description": "كنب زاوية يمتد على جدارين في صالة واسعة، طرفه جلسة ممدودة عريضة وطرفه الآخر بمسند منخفض. معه مخدات صغيرة من اللون نفسه.",
+    "image": "https://atrazakw.shop/images/product_1786836574732_0_kamvc.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836574732_0_kamvc.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836574732_0_kamvc.jpg"
+    ],
+    "slug": "16-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية مع شيزلونج",
+      "اللون": "بيج فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 17,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية بني فاتح مع شيزلونج وبوف",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836611811_0_j93sm.jpg",
+    "description": "كنب زاوية بقماش مخملي بني فاتح، بجلسة ممدودة على الطرف وبوف منفصل، ومخدات بلون أفتح. القاعدة مرتفعة على أرجل داكنة.",
+    "image": "https://atrazakw.shop/images/product_1786836611811_0_j93sm.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836611811_0_j93sm.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836611811_0_j93sm.jpg"
+    ],
+    "slug": "17-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية مع شيزلونج وبوف",
+      "اللون": "بني فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 18,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية أزرق رمادي بظهر مضلع",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836659550_0_77ibk.jpg",
+    "description": "كنب زاوية طويل ظهره ومقاعده مقسمة بخطوط طولية، بقماش أزرق رمادي مع مخدات كحلية ومنقوشة. يغطي جدارين كاملين.",
+    "image": "https://atrazakw.shop/images/product_1786836659550_0_77ibk.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836659550_0_77ibk.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836659550_0_77ibk.jpg"
+    ],
+    "slug": "18-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية على جدارين",
+      "اللون": "أزرق رمادي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 19,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية خردلي مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836697063_0_h64bv.jpg",
+    "description": "كنب زاوية بقماش مخملي خردلي وحواف محددة بخيط من اللون نفسه، وجلسة ممدودة مربعة. معه مخدات زرقاء فاتحة تخفف قوة اللون.",
+    "image": "https://atrazakw.shop/images/product_1786836697063_0_h64bv.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836697063_0_h64bv.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836697063_0_h64bv.jpg"
+    ],
+    "slug": "19-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية مع شيزلونج",
+      "اللون": "خردلي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 20,
-    "name": "كنب الكويت",
+    "name": "جلسة أرضية رمادية بظهر مبطن",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836737431_0_2awan.jpg",
+    "description": "جلسة أرضية على ثلاثة جدران بقماش رمادي، ظهرها مبطن بأزرار ومساندها الجانبية مرتفعة، مع مخدات بيضاء وبنية.",
+    "image": "https://atrazakw.shop/images/product_1786836737431_0_2awan.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836737431_0_2awan.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836737431_0_2awan.jpg"
+    ],
+    "slug": "20-knb-alkwyt",
+    "specs": {
+      "الشكل": "أرضية على ثلاثة جدران",
+      "اللون": "رمادي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 21,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية منخفض بيج وردي",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836784025_0_sqx7p.jpg",
+    "description": "كنب زاوية منخفض بخطوط مستقيمة وظهر قصير، بقماش بيج مائل للوردي وخياطة بارزة على الحواف. يناسب الصالات ذات النوافذ المنخفضة.",
+    "image": "https://atrazakw.shop/images/product_1786836784025_0_sqx7p.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836784025_0_sqx7p.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836784025_0_sqx7p.jpg"
+    ],
+    "slug": "21-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية منخفض",
+      "اللون": "بيج وردي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 22,
-    "name": "كنب الكويت",
+    "name": "كنب صالة بيج فاتح على ثلاثة جدران",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل جميع انواع قنات وكنب\n\nآسفنج البغلي درجة الاولى",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836822891_0_5oj6r.jpg",
+    "description": "كنب بقاعدة عريضة يحيط بثلاثة جدران، ظهره مخدات كبيرة متحركة من القماش نفسه. القماش كتاني بيج مائل للرمادي.",
+    "image": "https://atrazakw.shop/images/product_1786836822891_0_5oj6r.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786836822891_0_5oj6r.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786836822891_0_5oj6r.jpg"
+    ],
+    "slug": "22-knb-alkwyt",
+    "specs": {
+      "الشكل": "على ثلاثة جدران",
+      "اللون": "بيج رمادي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 23,
-    "name": "ستائر الكويت",
+    "name": "ستائر ويفي زرقاء لديوانية دائرية",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837011963_0_poad4.jpg",
+    "description": "ستائر بثنيات متساوية تغطي جداراً دائرياً كاملاً من السقف إلى ظهر الجلسات، بلون أزرق رمادي وإضاءة مخفية خلف السقف.",
+    "image": "https://atrazakw.shop/images/product_1786837011963_0_poad4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837011963_0_poad4.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837011963_0_poad4.jpg"
+    ],
+    "slug": "23-stayr-alkwyt",
+    "specs": {
+      "النوع": "ويفي قماش سادة",
+      "اللون": "أزرق رمادي",
+      "المكان": "ديوانية"
+    }
   },
   {
     "id": 24,
-    "name": "ستائر الكويت",
+    "name": "ستائر بيج بطبقتين ومرابط",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837054979_0_3wqyf.jpg",
+    "description": "طبقة شيفون كريمية في الوسط وستارتان بيج على الجانبين مربوطتان بمرابط من القماش نفسه، مع إضاءة مخفية أعلى الستارة.",
+    "image": "https://atrazakw.shop/images/product_1786837054979_0_3wqyf.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837054979_0_3wqyf.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837054979_0_3wqyf.jpg"
+    ],
+    "slug": "24-stayr-alkwyt",
+    "specs": {
+      "النوع": "قماش وشيفون",
+      "اللون": "بيج وكريمي",
+      "المكان": "غرفة أو صالة"
+    }
   },
   {
     "id": 25,
-    "name": "ستائر الكويت",
+    "name": "ستائر شيفون أبيض لغرفة النوم",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837094632_0_ij131.jpg",
+    "description": "شيفون أبيض بطبقتين، الأمامية مرفوعة من الجانبين بمشابك. تمرر الضوء وتخفف الرؤية من الخارج نهاراً.",
+    "image": "https://atrazakw.shop/images/product_1786837094632_0_ij131.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837094632_0_ij131.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837094632_0_ij131.jpg"
+    ],
+    "slug": "25-stayr-alkwyt",
+    "specs": {
+      "النوع": "شيفون بطبقتين",
+      "اللون": "أبيض",
+      "المكان": "غرفة نوم"
+    }
   },
   {
     "id": 26,
-    "name": "ستائر الكويت",
+    "name": "ستائر شيفون ويفي لواجهة زجاجية",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837140457_0_0gvue.jpg",
+    "description": "ستارة شيفون بثنيات متساوية على واجهة زجاجية طويلة في ممر، مع إضاءة مخفية في السقف تظهر خلف القماش.",
+    "image": "https://atrazakw.shop/images/product_1786837140457_0_0gvue.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837140457_0_0gvue.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837140457_0_0gvue.jpg"
+    ],
+    "slug": "26-stayr-alkwyt",
+    "specs": {
+      "النوع": "شيفون ويفي",
+      "اللون": "أبيض",
+      "المكان": "واجهة زجاجية"
+    }
   },
   {
     "id": 27,
-    "name": "ستائر الكويت",
+    "name": "ستائر بيج كلاسيكية بمرابط عنابية",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837176825_0_lovo9.jpg",
+    "description": "ستارتان من قماش ثقيل بيج ذهبي مربوطتان إلى الجانبين بمرابط عنابية تطابق لون الكراسي، وخلفهما شيفون فاتح.",
+    "image": "https://atrazakw.shop/images/product_1786837176825_0_lovo9.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837176825_0_lovo9.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837176825_0_lovo9.jpg"
+    ],
+    "slug": "27-stayr-alkwyt",
+    "specs": {
+      "النوع": "قماش ثقيل وشيفون",
+      "اللون": "بيج ذهبي وعنابي",
+      "المكان": "صالة استقبال"
+    }
   },
   {
     "id": 28,
-    "name": "ستائر الكويت",
+    "name": "ستائر كريمي ويفي لصالة بنوافذ متعددة",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837219478_0_pxwbx.jpg",
+    "description": "ستائر كريمية من السقف إلى الأرض على ثلاث نوافذ متجاورة، مع طبقة شيفون خلفها. اللون قريب من لون الجدار فتبدو النوافذ أوسع.",
+    "image": "https://atrazakw.shop/images/product_1786837219478_0_pxwbx.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837219478_0_pxwbx.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837219478_0_pxwbx.jpg"
+    ],
+    "slug": "28-stayr-alkwyt",
+    "specs": {
+      "النوع": "ويفي مع شيفون",
+      "اللون": "كريمي",
+      "المكان": "صالة استقبال"
+    }
   },
   {
     "id": 29,
-    "name": "ستائر الكويت",
+    "name": "ستائر كريمي بطبقتين من السقف إلى الأرض",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837261138_0_yttpi.jpg",
+    "description": "طبقة قماش كريمية وخلفها شيفون أبيض، داخل إطار جبسي حول النافذة. تُفتح الطبقتان كل واحدة وحدها.",
+    "image": "https://atrazakw.shop/images/product_1786837261138_0_yttpi.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837261138_0_yttpi.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837261138_0_yttpi.jpg"
+    ],
+    "slug": "29-stayr-alkwyt",
+    "specs": {
+      "النوع": "قماش وشيفون",
+      "اللون": "كريمي وأبيض",
+      "المكان": "صالة"
+    }
   },
   {
     "id": 30,
-    "name": "ستائر الكويت",
+    "name": "ستارة رول بيج لغرفة الملابس",
     "price": "5",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837308593_0_jeuja.jpg",
+    "description": "ستارة رول بيج تمرر ضوءاً خفيفاً وتحجب الرؤية، بسلسلة جانبية للتحكم. تشغل مساحة قليلة بين الخزائن.",
+    "image": "https://atrazakw.shop/images/product_1786837308593_0_jeuja.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837308593_0_jeuja.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837308593_0_jeuja.jpg"
+    ],
+    "slug": "30-stayr-alkwyt",
+    "specs": {
+      "النوع": "رول",
+      "اللون": "بيج",
+      "المكان": "غرفة ملابس"
+    }
   },
   {
     "id": 31,
-    "name": "ستائر الكويت",
+    "name": "ستارة رول رمادية للمطبخ فوق المغسلة",
     "price": "5",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837338840_0_do9sz.jpg",
+    "description": "ستارة رول بنسيج رمادي محبب فوق مغسلة المطبخ، بسلسلة سوداء. ترتفع بالكامل عند استعمال المغسلة.",
+    "image": "https://atrazakw.shop/images/product_1786837338840_0_do9sz.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837338840_0_do9sz.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837338840_0_do9sz.jpg"
+    ],
+    "slug": "31-stayr-alkwyt",
+    "specs": {
+      "النوع": "رول",
+      "اللون": "رمادي",
+      "المكان": "مطبخ"
+    }
   },
   {
     "id": 32,
-    "name": "ستائر الكويت",
+    "name": "ستائر بيج مع شيفون لغرفة جديدة",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837380273_0_j0ax5.jpg",
+    "description": "ستارتان بيج مائل للأخضر على جانبي النافذة وشيفون أبيض في الوسط، تمتد من السقف إلى الأرض.",
+    "image": "https://atrazakw.shop/images/product_1786837380273_0_j0ax5.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837380273_0_j0ax5.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837380273_0_j0ax5.jpg"
+    ],
+    "slug": "32-stayr-alkwyt",
+    "specs": {
+      "النوع": "قماش وشيفون",
+      "اللون": "بيج مائل للأخضر وأبيض",
+      "المكان": "غرفة"
+    }
   },
   {
     "id": 33,
-    "name": "ستائر الكويت",
+    "name": "ستارة رول بنية لنافذة المطبخ",
     "price": "5",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837420149_0_zxbri.jpg",
+    "description": "ستارة رول بنية داكنة بمقاس فتحة النافذة فوق المغسلة، سطحها أملس يسهل مسحه.",
+    "image": "https://atrazakw.shop/images/product_1786837420149_0_zxbri.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837420149_0_zxbri.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837420149_0_zxbri.jpg"
+    ],
+    "slug": "33-stayr-alkwyt",
+    "specs": {
+      "النوع": "رول",
+      "اللون": "بني داكن",
+      "المكان": "مطبخ"
+    }
   },
   {
     "id": 34,
-    "name": "ستائر الكويت",
+    "name": "ستائر رول رمادية لثلاث نوافذ",
     "price": "5",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837454205_0_7whi3.jpg",
+    "description": "ثلاث ستائر رول بلون رمادي فاتح على نوافذ متجاورة، كل ستارة تتحرك وحدها بسلسلة.",
+    "image": "https://atrazakw.shop/images/product_1786837454205_0_7whi3.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837454205_0_7whi3.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837454205_0_7whi3.jpg"
+    ],
+    "slug": "34-stayr-alkwyt",
+    "specs": {
+      "النوع": "رول",
+      "اللون": "رمادي فاتح",
+      "المكان": "غرفة جلوس أو مكتب"
+    }
   },
   {
     "id": 35,
-    "name": "ستائر الكويت",
+    "name": "ستارة رول بيج رمادي لغرفة النوم",
     "price": "5",
     "category": "sitar",
-    "description": "تفصيل جميع انواع الستائر \n\nخام +رول+ويفي+شتر+عازل",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837488121_0_gkp2c.jpg",
+    "description": "ستارة رول تغطي النافذة كاملة بزيادة على الأطراف لتقليل الضوء الداخل من الجوانب.",
+    "image": "https://atrazakw.shop/images/product_1786837488121_0_gkp2c.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837488121_0_gkp2c.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786837488121_0_gkp2c.jpg"
+    ],
+    "slug": "35-stayr-alkwyt",
+    "specs": {
+      "النوع": "رول",
+      "اللون": "بيج رمادي",
+      "المكان": "غرفة نوم"
+    }
   },
   {
     "id": 36,
-    "name": "جلسة ديوانية بقاعدة خشب",
+    "name": "جلسة ديوانية أرضية بتكايات خشب وإطار مزخرف",
     "price": "20",
     "category": "diwaniya",
-    "description": "جلسة ديوانية أرضية بقاعدة خشبية ومساند بإسفنج البغلي، تُفصَّل حسب المقاس.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837628675_0_sfeif.jpg",
+    "description": "جلسة أرضية للديوانية بمساند متصلة من قماش فاتح بنقشة هندسية ناعمة، يعلوها إطار خشبي بزخرفة محفورة على طول الجدار. تكايات اليد موضوعة على قواعد خشبية بنية تصلح سطحاً للفنجان والجوال. تُفصَّل حسب أطوال الجدران.",
+    "image": "https://atrazakw.shop/images/product_1786837628675_0_sfeif.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837628675_0_sfeif.jpg"
+      "https://atrazakw.shop/images/product_1786837628675_0_sfeif.jpg"
     ],
-    "slug": "36-mjals-alkwyt"
+    "slug": "36-mjals-alkwyt",
+    "specs": {
+      "النوع": "جلسة أرضية بمساند وتكايات",
+      "الخشب": "إطار علوي مزخرف وقواعد للتكايات",
+      "القماش": "فاتح بنقشة هندسية",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 37,
-    "name": "نقشة حفر كحلية على سجاد رمادي",
+    "name": "سجاد ديوانية رمادي بنقشة حفر كحلية",
     "price": "15",
     "category": "naqshat",
-    "description": "نقشة حفر يدوي بلونين الكحلي والأبيض على أرضية رمادية. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837667033_0_foxjc.jpg",
+    "description": "نقشة مدببة الطرفين في وسط ديوانية، حشوتها كحلية وخطوطها كريمية بارزة، على سجاد رمادي متموج اللون. حول السجاد جلسات أرضية بيضاء، فيبقى الكحلي هو اللون الوحيد القوي في المكان.",
+    "image": "https://atrazakw.shop/images/product_1786837667033_0_foxjc.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837667033_0_foxjc.jpg"
+      "https://atrazakw.shop/images/product_1786837667033_0_foxjc.jpg"
     ],
     "slug": "37-mjals-alkwyt",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي",
+      "ألوان النقشة": "كحلي وكريمي",
+      "نوع النقشة": "وسطية مدببة",
+      "يناسب": "ديوانية بجلسات فاتحة"
+    }
   },
   {
     "id": 38,
-    "name": "جلسة ديوانية أرضية مع سجاد منقوش",
+    "name": "جلسة ديوانية أرضية بيج مع سجاد منقوش",
     "price": "10",
     "category": "diwaniya",
-    "description": "جلسة ديوانية أرضية بمساند فاتحة مع سجاد بنقشة محفورة، تُفصَّل حسب المقاس واللون.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837715306_0_gxqcf.jpg",
+    "description": "جلسة أرضية بمساند وتكايات يد من قماش بيج فاتح، موضوعة على سجاد رمادي تتوسطه قطعة منقوشة بإطار كحلي وبيج وبني. خلفها وجار بشاشة ومكتبات سوداء مضاءة. تظهر الصورة كيف تتناسق الجلسة الفاتحة مع نقشة قوية الألوان.",
+    "image": "https://atrazakw.shop/images/product_1786837715306_0_gxqcf.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786837715306_0_gxqcf.jpg"
+      "https://atrazakw.shop/images/product_1786837715306_0_gxqcf.jpg"
     ],
-    "slug": "38-mjals-alkwyt"
+    "slug": "38-mjals-alkwyt",
+    "specs": {
+      "النوع": "جلسة أرضية بمساند وتكايات",
+      "القماش": "بيج فاتح",
+      "السجاد في الصورة": "رمادي بنقشة كحلية وبيج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 39,
     "name": "سجاد غرف بنسيج حلقات بارز",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد بنسيج حلقات بارز وملمس محبب، بألوان الأبيض والكريمي والبيج والرمادي كما في لوحة العينات. مناسب لغرف النوم والممرات ويُخفي أثر المشي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844457568_0_fahd4.jpg",
+    "description": "سجاد من خيوط سميكة ملفوفة على شكل حلقات، يعطي سطحاً محبباً بلونين متقاربين في كل عينة. الحلقات المغلقة لا تظهر عليها خطوط المكنسة، والمزج بين الفاتح والداكن يخفي الغبار بين مرات الكنس.",
+    "image": "https://atrazakw.shop/images/product_1786844457568_0_fahd4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844457568_0_fahd4.jpg"
+      "https://atrazakw.shop/images/product_1786844457568_0_fahd4.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "39-sjad-trky"
+    "slug": "39-sjad-trky",
+    "specs": {
+      "النوع": "حلقات بارزة بلونين",
+      "الألوان": "أبيض وكريمي وبيج ورمادي فاتح وداكن",
+      "أرقام العينات": "301 و342 و362 و363 و3424–3428",
+      "يناسب": "غرف النوم والممرات"
+    }
   },
   {
     "id": 40,
     "name": "سجاد تركي سادة ناعم - مجموعة S-100",
     "price": "12",
     "category": "sajad",
-    "description": "سجاد تركي سادة ناعم من مجموعة S-100 بألوان الكريمي والبيج والجملي والبني والرمادي والرمادي الداكن، لغرف النوم والصالات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844519514_0_8u0f1.jpg",
+    "description": "سجاد تركي سادة بوبر ناعم وألوان دافئة متقاربة، من العاجي إلى الجملي والبني، ومعها رمادي فاتح وداكن. من أوفر أصناف السادة عندنا بسعر 12 د.ك للمتر الطولي، ويناسب فرش أكثر من غرفة بلون واحد.",
+    "image": "https://atrazakw.shop/images/product_1786844519514_0_8u0f1.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844519514_0_8u0f1.jpg"
+      "https://atrazakw.shop/images/product_1786844519514_0_8u0f1.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "40-sjad-trky"
+    "slug": "40-sjad-trky",
+    "specs": {
+      "النوع": "سادة ناعم",
+      "الألوان": "عاجي وكريمي وبيج وجملي وبني ورمادي",
+      "أرقام العينات": "S-100 إلى S-108",
+      "يناسب": "غرف النوم والصالات"
+    }
   },
   {
     "id": 41,
     "name": "سجاد تركي سادة بالرمادي والعنابي والخردلي",
     "price": "12",
     "category": "sajad",
-    "description": "سجاد تركي سادة بألوان الرمادي والبيج والذهبي والعنابي والخردلي. الألوان الهادئة لغرف النوم، والعنابي والخردلي للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844568383_0_htxah.jpg",
+    "description": "لوحة سادة تجمع ألواناً هادئة مع لونين قويين هما العنابي والخردلي. يمكن استعمال الرمادي أو البيج لغرفة النوم، والعنابي لديوانية أو مجلس تراثي، والخردلي لغرفة جلوس بأثاث رمادي.",
+    "image": "https://atrazakw.shop/images/product_1786844568383_0_htxah.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844568383_0_htxah.jpg"
+      "https://atrazakw.shop/images/product_1786844568383_0_htxah.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "41-sjad-trky"
+    "slug": "41-sjad-trky",
+    "specs": {
+      "النوع": "سادة ناعم",
+      "الألوان": "رمادي وبيج وجملي وعنابي وخردلي",
+      "أرقام العينات": "120 و183 و194 و8608 و8738 و8741 و8783 و8792",
+      "يناسب": "الغرف والمجالس"
+    }
   },
   {
     "id": 42,
     "name": "سجاد تركي سادة - مجموعة AL",
     "price": "12",
     "category": "sajad",
-    "description": "سجاد تركي سادة ناعم من مجموعة AL بألوان الأبيض والوردي الترابي والرمادي والكريمي والرمادي المخضر والبيج، مناسب لغرف النوم. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844610585_0_6ny8f.jpg",
+    "description": "سجاد تركي سادة بلمعة خفيفة وثمانية ألوان ناعمة، منها الوردي الترابي والرمادي المخضر النادران في لوحات السادة. اللمعة تُظهر اتجاه الوبر، فيبدو اللون أفتح أو أغمق حسب مكان وقوفك.",
+    "image": "https://atrazakw.shop/images/product_1786844610585_0_6ny8f.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844610585_0_6ny8f.jpg"
+      "https://atrazakw.shop/images/product_1786844610585_0_6ny8f.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "42-sjad-trky"
+    "slug": "42-sjad-trky",
+    "specs": {
+      "النوع": "سادة بلمعة خفيفة",
+      "الألوان": "أبيض ووردي ترابي ورمادي وكريمي ورمادي مخضر وبيج",
+      "أرقام العينات": "AL-1 إلى AL-8",
+      "يناسب": "غرف النوم"
+    }
   },
   {
     "id": 43,
     "name": "سجاد تركي سادة بالأخضر والأزرق والخردلي",
     "price": "12",
     "category": "sajad",
-    "description": "سجاد تركي سادة بألوان الأخضر الزيتي والأزرق والخردلي إلى جانب البيج والرمادي والبني، مناسب لغرف الجلوس وغرف الأطفال. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844650590_0_yt8z5.jpg",
+    "description": "سجاد تركي سادة بعشرة ألوان، أربعة منها واضحة: الأزرق والأخضر الزيتي والخردلي والبني، والبقية محايدة. يناسب من يريد أرضية ملونة في غرفة الأطفال أو غرفة الجلوس ولوناً محايداً من المجموعة نفسها لبقية البيت.",
+    "image": "https://atrazakw.shop/images/product_1786844650590_0_yt8z5.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844650590_0_yt8z5.jpg"
+      "https://atrazakw.shop/images/product_1786844650590_0_yt8z5.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "43-sjad-trky"
+    "slug": "43-sjad-trky",
+    "specs": {
+      "النوع": "سادة",
+      "الألوان": "بيج ورمادي وأزرق وبني وخردلي وأخضر زيتي",
+      "أرقام العينات": "8671–8680 و8991",
+      "يناسب": "غرف الجلوس وغرف الأطفال"
+    }
   },
   {
     "id": 44,
     "name": "سجاد غرف تركي سادة بألوان ترابية",
     "price": "12",
     "category": "sajad",
-    "description": "سجاد تركي سادة لغرف النوم بألوان ترابية: البيج والبني والجملي والرمادي، ومعها الأزرق والعنابي والذهبي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844687315_0_ac2i0.jpg",
+    "description": "سجاد تركي سادة باثني عشر لوناً يغلب عليها الترابي: البيج الدافئ والجملي والبني، مع أزرق وعنابي وذهبي لمن يريد لوناً ثانياً. درجات البني متقاربة، لذلك قارن العينات في ضوء النهار قبل الاختيار.",
+    "image": "https://atrazakw.shop/images/product_1786844687315_0_ac2i0.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844687315_0_ac2i0.jpg"
+      "https://atrazakw.shop/images/product_1786844687315_0_ac2i0.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "44-sjad-trky"
+    "slug": "44-sjad-trky",
+    "specs": {
+      "النوع": "سادة بألوان ترابية",
+      "الألوان": "بيج وبني وجملي ورمادي وأزرق وعنابي وذهبي",
+      "أرقام العينات": "8608 و8769 و8824–8829 و120 و194",
+      "يناسب": "غرف النوم"
+    }
   },
   {
     "id": 45,
     "name": "سجاد غرف أطفال سادة بألوان الأزرق والأحمر",
     "price": "13",
     "category": "sajad",
-    "description": "سجاد سادة لغرف الأطفال بألوان الأزرق الملكي والأحمر والبنفسجي والفيروزي، ومعها البني والرمادي والجملي والذهبي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844732465_0_2c6t2.jpg",
+    "description": "سجاد سادة بألوان صافية قوية: أزرق ملكي وأحمر وبنفسجي وفيروزي، يمكن اختيارها لغرفة طفل أو ركن لعب. ومعها درجات بني وجملي للغرف الأخرى. اللون الواحد من الجدار إلى الجدار يترك مساحة للعب بلا حواف يتعثر بها الطفل.",
+    "image": "https://atrazakw.shop/images/product_1786844732465_0_2c6t2.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844732465_0_2c6t2.jpg"
+      "https://atrazakw.shop/images/product_1786844732465_0_2c6t2.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "45-sjad-trky"
+    "slug": "45-sjad-trky",
+    "specs": {
+      "النوع": "سادة بألوان قوية",
+      "الألوان": "أزرق ملكي وأحمر وبنفسجي وفيروزي وبني وجملي وذهبي",
+      "أرقام العينات": "109–126 و191–195",
+      "يناسب": "غرف الأطفال"
+    }
   },
   {
     "id": 46,
     "name": "سجاد صالات تركي سادة كثيف",
     "price": "13",
     "category": "sajad",
-    "description": "سجاد تركي سادة كثيف للصالات بألوان البيج والكريمي والرمادي والبني والأزرق والأخضر والخردلي، كما في لوحة العينات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844778211_0_k4xts.jpg",
+    "description": "سجاد سادة بوبر متراص للصالات كثيرة الاستعمال، بعشرة ألوان. القطعة الطويلة أسفل اللوحة تُظهر شكل البيج على مساحة أكبر، وهي أقرب إلى ما تراه بعد الفرش من المربعات الصغيرة.",
+    "image": "https://atrazakw.shop/images/product_1786844778211_0_k4xts.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844778211_0_k4xts.jpg"
+      "https://atrazakw.shop/images/product_1786844778211_0_k4xts.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "46-sjad-trky"
+    "slug": "46-sjad-trky",
+    "specs": {
+      "النوع": "سادة بوبر متراص",
+      "الألوان": "بيج وكريمي ورمادي وبني وأزرق وأخضر وخردلي",
+      "أرقام العينات": "8671–8680 و8991",
+      "يناسب": "الصالات"
+    }
   },
   {
     "id": 47,
     "name": "سجاد تركي سادة بالرمادي والأخضر الداكن",
     "price": "13",
     "category": "sajad",
-    "description": "سجاد تركي سادة بألوان الرمادي والأخضر الداكن والرمادي المزرق، ومعها البني والبيج والكريمي، مناسب للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844814526_0_cep4r.jpg",
+    "description": "لوحة سادة بألوان داكنة ومتوسطة، أبرزها الأخضر القريب من الأسود والأزرق الرمادي والبني الغامق. الألوان الداكنة تناسب غرفة تلفزيون أو مكتباً منزلياً، لكنها تُظهر الوبر الفاتح والغبار أكثر من المتوسطة.",
+    "image": "https://atrazakw.shop/images/product_1786844814526_0_cep4r.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844814526_0_cep4r.jpg"
+      "https://atrazakw.shop/images/product_1786844814526_0_cep4r.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "47-sjad-trky"
+    "slug": "47-sjad-trky",
+    "specs": {
+      "النوع": "سادة",
+      "الألوان": "رمادي وأخضر داكن وأزرق رمادي وبني وبيج وكريمي",
+      "أرقام العينات": "8982–8998 و9000",
+      "يناسب": "غرف الجلوس والمكاتب المنزلية"
+    }
   },
   {
     "id": 48,
     "name": "سجاد غرف نوم تركي بألوان البيج والرمادي",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد تركي ناعم لغرف النوم بدرجات البيج والرمادي الفاتح والرمادي الداكن والموكا، من مجموعة 8957–8966. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844859830_0_6x6xv.jpg",
+    "description": "سجاد تركي ناعم بخيوط ممزوجة من لونين في كل عينة، بدرجات البيج والرمادي والموكا. المزج يعطي عمقاً للون ويخفي أثر المشي في غرفة النوم. الأسود الممزوج بالرمادي هو الأغمق في المجموعة.",
+    "image": "https://atrazakw.shop/images/product_1786844859830_0_6x6xv.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844859830_0_6x6xv.jpg"
+      "https://atrazakw.shop/images/product_1786844859830_0_6x6xv.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "48-sjad-trky"
+    "slug": "48-sjad-trky",
+    "specs": {
+      "النوع": "سادة بخيط ممزوج",
+      "الألوان": "بيج ورمادي فاتح وداكن وموكا وأسود رمادي",
+      "أرقام العينات": "8957–8966",
+      "يناسب": "غرف النوم"
+    }
   },
   {
     "id": 49,
     "name": "سجاد تركي سادة - مجموعة JD",
     "price": "14",
     "category": "sajad",
-    "description": "سجاد تركي سادة من مجموعة JD بألوان البيج والكريمي والرمادي الداكن والأسود والذهبي، مناسب للصالات وغرف النوم. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844894902_0_vv0ec.jpg",
+    "description": "سجاد تركي سادة بعينات كبيرة تُظهر اللون بوضوح: درجات البيج والكريمي، ورمادي داكن، وأسود صافٍ، وذهبي. الأسود والذهبي مطلوبان للمجالس والمحلات أكثر من غرف النوم.",
+    "image": "https://atrazakw.shop/images/product_1786844894902_0_vv0ec.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844894902_0_vv0ec.jpg"
+      "https://atrazakw.shop/images/product_1786844894902_0_vv0ec.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "49-sjad-trky"
+    "slug": "49-sjad-trky",
+    "specs": {
+      "النوع": "سادة",
+      "الألوان": "بيج وكريمي ورمادي داكن وأسود وذهبي",
+      "أرقام العينات": "JD-1 إلى JD-10",
+      "يناسب": "المجالس والصالات"
+    }
   },
   {
     "id": 50,
     "name": "سجاد صالات سادة بالعنابي والأزرق والأخضر",
     "price": "14",
     "category": "sajad",
-    "description": "سجاد سادة للصالات بألوان العنابي والأزرق والأخضر والرمادي المزرق، ومعها البني والرمادي والبيج. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844932298_0_cvgd0.jpg",
+    "description": "سجاد سادة باثني عشر لوناً للصالات: عنابي وأزرق ملكي وأخضر عشبي ورمادي بنفسجي، مع ستة ألوان محايدة. إن كان كنب الصالة بلون واحد هادئ فالأرضية الملونة هنا تصير هي لون الغرفة.",
+    "image": "https://atrazakw.shop/images/product_1786844932298_0_cvgd0.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844932298_0_cvgd0.jpg"
+      "https://atrazakw.shop/images/product_1786844932298_0_cvgd0.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "50-sjad-trky"
+    "slug": "50-sjad-trky",
+    "specs": {
+      "النوع": "سادة",
+      "الألوان": "عنابي وأزرق وأخضر ورمادي بنفسجي وبني وبيج",
+      "أرقام العينات": "8256 و8284–8293 و8701 و117 و120",
+      "يناسب": "الصالات والمجالس"
+    }
   },
   {
     "id": 51,
     "name": "سجاد تركي سادة بالكحلي والبيج",
     "price": "14",
     "category": "sajad",
-    "description": "سجاد تركي سادة بألوان الكحلي والبيج والكريمي والرمادي والبني، مناسب لغرف النوم والصالات. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844976325_0_l54dj.jpg",
+    "description": "سجاد تركي سادة أبرز ألوانه كحلي مخضر وكريمي عاجي، ومعهما درجات بني ورمادي. الكحلي قريب من لون مساند كثير من الديوانيات، والكريمي يظهر في القطعة الطويلة أسفل اللوحة.",
+    "image": "https://atrazakw.shop/images/product_1786844976325_0_l54dj.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786844976325_0_l54dj.jpg"
+      "https://atrazakw.shop/images/product_1786844976325_0_l54dj.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "51-sjad-trky"
+    "slug": "51-sjad-trky",
+    "specs": {
+      "النوع": "سادة",
+      "الألوان": "كحلي وعاجي وبيج ورمادي وبني",
+      "أرقام العينات": "8709–8712 و8450 و8517 و8553 و8587",
+      "يناسب": "غرف النوم والديوانيات"
+    }
   },
   {
     "id": 52,
     "name": "سجاد صالات مطبوع بنقشة رخامية",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد مطبوع للصالات بنقشة رخامية بألوان الأبيض والرمادي والأزرق الفاتح والأسود، يناسب الصالات ذات الأرضيات الرخامية والكنب الفاتح. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845027042_0_36nzh.jpg",
+    "description": "سجاد بنقشة تشبه عروق الرخام والصخور، بلونين في كل قطعة: أبيض مع رمادي أو أزرق أو أسود أو بيج. النقشة غير منتظمة فلا تظهر فيها وصلات الرول بسهولة، وتنسجم مع جدران الرخام والديكور الحديث.",
+    "image": "https://atrazakw.shop/images/product_1786845027042_0_36nzh.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845027042_0_36nzh.jpg"
+      "https://atrazakw.shop/images/product_1786845027042_0_36nzh.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "52-sjad-trky"
+    "slug": "52-sjad-trky",
+    "specs": {
+      "النوع": "بنقشة رخامية",
+      "الألوان": "أبيض ورمادي وأزرق فاتح وأسود وبيج",
+      "يناسب": "الصالات الحديثة"
+    }
   },
   {
     "id": 53,
     "name": "سجاد مطبوع بزخرفة أوراق دمشقية",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد مطبوع بزخرفة أوراق دمشقية بألوان الرمادي والأبيض والأزرق والأسود والبيج، مناسب للصالات وغرف الجلوس. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845074877_0_gvow6.jpg",
+    "description": "سجاد بزخرفة أوراق صغيرة متكررة على طريقة القماش الدمشقي، بلونين في كل قطعة. النقشة الصغيرة الكثيفة تخفي آثار الاستعمال وتصلح للغرف المتوسطة، والأسود مع الأبيض أقواها ظهوراً.",
+    "image": "https://atrazakw.shop/images/product_1786845074877_0_gvow6.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845074877_0_gvow6.jpg"
+      "https://atrazakw.shop/images/product_1786845074877_0_gvow6.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "53-sjad-trky"
+    "slug": "53-sjad-trky",
+    "specs": {
+      "النوع": "بزخرفة دمشقية صغيرة",
+      "الألوان": "رمادي وأبيض وأزرق وأسود وبيج",
+      "يناسب": "الصالات وغرف الجلوس"
+    }
   },
   {
     "id": 54,
     "name": "سجاد غرف مطبوع بورود وخطوط طولية",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد مطبوع لغرف النوم والجلوس بورود صغيرة على خطوط طولية، بأرضيات البيج والرمادي والأزرق والكحلي والكريمي. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845122598_0_07auw.jpg",
+    "description": "المجموعة نفسها المعروضة في سجاد الصالات المطبوع بنقشة ورود، مصورة على أرضية خشبية. تُظهر الصورة فرق اللون بين الأرضية الكحلية والبيج الذهبي جنباً إلى جنب.",
+    "image": "https://atrazakw.shop/images/product_1786845122598_0_07auw.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845122598_0_07auw.jpg"
+      "https://atrazakw.shop/images/product_1786845122598_0_07auw.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "54-sjad-trky"
+    "slug": "54-sjad-trky",
+    "specs": {
+      "النوع": "مطبوع بورود وخطوط",
+      "الألوان": "بيج ورمادي وأزرق وكحلي وكريمي",
+      "أرقام العينات": "مجموعة 1026",
+      "يناسب": "غرف النوم والجلوس"
+    },
+    "canonicalOf": 12
   },
   {
     "id": 55,
     "name": "سجاد صالات مطبوع بنقشة تموجات",
     "price": "15",
     "category": "sajad",
-    "description": "سجاد مطبوع للصالات بنقشة تموجات ودوائر بألوان البيج والرمادي والكحلي مع خطوط بنية وبرتقالية. يُقص حسب مقاس المكان ويُركّب جدار إلى جدار، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845158324_0_30mbz.jpg",
+    "description": "سجاد بخطوط منحنية كبيرة وحلزونات على أرضية مخططة، بستة ألوان بين البيج والرمادي والكحلي، مع خطوط بنية وبرتقالية وزرقاء. النقشة كبيرة ومتحركة، فهي أنسب لصالة واسعة قليلة القطع.",
+    "image": "https://atrazakw.shop/images/product_1786845158324_0_30mbz.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786845158324_0_30mbz.jpg"
+      "https://atrazakw.shop/images/product_1786845158324_0_30mbz.jpg"
     ],
     "priceUnit": "للمتر الطولي",
-    "slug": "55-sjad-trky"
+    "slug": "55-sjad-trky",
+    "specs": {
+      "النوع": "بتموجات وحلزونات",
+      "الألوان": "بيج ورمادي وكحلي وأبيض مع بني وبرتقالي",
+      "أرقام العينات": "مجموعة 1025",
+      "يناسب": "الصالات الواسعة"
+    }
   },
   {
     "id": 56,
-    "name": "كنب الكويت",
+    "name": "كنب صالة بيج بتصميم كلاسيكي",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936720602_0_dx0wz.jpg",
+    "description": "كنب طويل بمقعد واحد متصل ومخدات خلفية متحركة، بقماش كتاني فاتح. التصميم هادئ بمساند جانبية مستقيمة.",
+    "image": "https://atrazakw.shop/images/product_1786936720602_0_dx0wz.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936720602_0_dx0wz.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936720602_0_dx0wz.jpg"
+    ],
+    "slug": "56-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم طويل",
+      "اللون": "كريمي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 57,
-    "name": "كنب الكويت",
+    "name": "كنب ديوانية رمادي بظهر مضلع على ثلاثة جدران",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936792931_0_4c834.jpg",
+    "description": "كنب يلتف على ثلاثة جدران في مجلس طويل، ظهره مقسم بخطوط طولية وطرفاه منحنيان إلى الأسفل، بقماش مخملي رمادي مائل للبيج.",
+    "image": "https://atrazakw.shop/images/product_1786936792931_0_4c834.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936792931_0_4c834.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936792931_0_4c834.jpg"
+    ],
+    "slug": "57-knb-alkwyt",
+    "specs": {
+      "الشكل": "على ثلاثة جدران",
+      "اللون": "رمادي مائل للبيج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 58,
-    "name": "كنب الكويت",
+    "name": "طقم كنب مجلس بيج بقاعدة ذهبية",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936833855_0_qcy9v.jpg",
+    "description": "كنبة طويلة وكراسٍ مفردة بحواف مطوية وقاعدة معدنية بلون ذهبي، ومعها مقعد طويل في الوسط بلا ظهر. مخدات كثيرة بدرجات البيج والبني.",
+    "image": "https://atrazakw.shop/images/product_1786936833855_0_qcy9v.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936833855_0_qcy9v.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936833855_0_qcy9v.jpg"
+    ],
+    "slug": "58-knb-alkwyt",
+    "specs": {
+      "الشكل": "طقم مع مقعد وسط",
+      "اللون": "بيج بقاعدة ذهبية",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 59,
-    "name": "كنب الكويت",
+    "name": "جلسة ديوانية رمادية منخفضة بظهر مضلع",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936873370_0_zryn4.jpg",
+    "description": "جلسة منخفضة بقماش مخملي رمادي داكن تحيط بالغرفة، ظهرها مقسم طولياً ومعها مخدات أسطوانية ومربعة وطاولات صغيرة.",
+    "image": "https://atrazakw.shop/images/product_1786936873370_0_zryn4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936873370_0_zryn4.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936873370_0_zryn4.jpg"
+    ],
+    "slug": "59-knb-alkwyt",
+    "specs": {
+      "الشكل": "منخفضة حول الغرفة",
+      "اللون": "رمادي داكن",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 60,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية كريمي بخطوط مستقيمة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936911344_0_3yuqh.jpg",
+    "description": "كنب زاوية كريمي بظهر ومساند بارتفاع واحد وخياطة بسيطة، ومخدات من اللون نفسه. يناسب الشقق والصالات المتوسطة.",
+    "image": "https://atrazakw.shop/images/product_1786936911344_0_3yuqh.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936911344_0_3yuqh.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936911344_0_3yuqh.jpg"
+    ],
+    "slug": "60-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "كريمي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 61,
-    "name": "كنب الكويت",
+    "name": "جلسة أرضية رمادية مع تكايات ومخدات",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936946936_0_dfb1l.jpg",
+    "description": "جلسة أرضية على ثلاثة جدران بقماش رمادي فاتح، تقسمها تكايات منخفضة عليها مخدات داكنة. مناسبة لغرفة جلوس عائلية.",
+    "image": "https://atrazakw.shop/images/product_1786936946936_0_dfb1l.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936946936_0_dfb1l.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936946936_0_dfb1l.jpg"
+    ],
+    "slug": "61-knb-alkwyt",
+    "specs": {
+      "الشكل": "أرضية على ثلاثة جدران",
+      "اللون": "رمادي فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 62,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية رمادي مضلع بأرجل ذهبية",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936975441_0_rra3s.jpg",
+    "description": "كنب زاوية بظهر مقسم بخطوط طولية وقماش مخملي رمادي، على أرجل ذهبية مشكّلة، مع مخدات بيضاء منقوشة.",
+    "image": "https://atrazakw.shop/images/product_1786936975441_0_rra3s.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786936975441_0_rra3s.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786936975441_0_rra3s.jpg"
+    ],
+    "slug": "62-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "رمادي",
+      "الأرجل": "ذهبية",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 63,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية بيج بمساند عريضة مضلعة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937006657_0_gtqmt.jpg",
+    "description": "كنب زاوية بقماش بيج محبب، مساند يده عريضة بخطوط خياطة طولية، ومخداته الخلفية ممتلئة. الصورة مع مخدات خضراء فاتحة.",
+    "image": "https://atrazakw.shop/images/product_1786937006657_0_gtqmt.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937006657_0_gtqmt.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937006657_0_gtqmt.jpg"
+    ],
+    "slug": "63-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "بيج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 64,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية كريمي مضلع مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937039122_0_9e9j8.jpg",
+    "description": "كنب بثلاثة أضلاع وظهر مقسم طولياً، ينتهي بجلسة ممدودة من دون مسند. القماش كريمي، والمخدات بنقشة ذهبية.",
+    "image": "https://atrazakw.shop/images/product_1786937039122_0_9e9j8.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937039122_0_9e9j8.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937039122_0_9e9j8.jpg"
+    ],
+    "slug": "64-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاثة أضلاع مع شيزلونج",
+      "اللون": "كريمي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 65,
-    "name": "كنب الكويت",
+    "name": "كنب بني مخملي بقاعدة خشب داكنة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937070303_0_eol8x.jpg",
+    "description": "كنبتان متطابقتان بقماش مخملي بني فاتح وخياطة تحدد المساند، على قاعدة وأرجل خشبية داكنة. المخدات بنية وزرقاء.",
+    "image": "https://atrazakw.shop/images/product_1786937070303_0_eol8x.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937070303_0_eol8x.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937070303_0_eol8x.jpg"
+    ],
+    "slug": "65-knb-alkwyt",
+    "specs": {
+      "الشكل": "كنبتان مستقيمتان",
+      "اللون": "بني فاتح",
+      "القاعدة": "خشب داكن",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 66,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية قرميدي بظهر مبطن بأزرار",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937113349_0_oux41.jpg",
+    "description": "كنب زاوية بلون قرميدي وظهر بأزرار متباعدة ومساند جانبية مستقيمة، مع مخدات بيضاء. يعطي لوناً قوياً لصالة بجدران فاتحة.",
+    "image": "https://atrazakw.shop/images/product_1786937113349_0_oux41.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937113349_0_oux41.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937113349_0_oux41.jpg"
+    ],
+    "slug": "66-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "قرميدي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 67,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية أزرق فاتح بظهر مضلع",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937142769_0_fum60.jpg",
+    "description": "كنب زاوية بلون أزرق رمادي فاتح، ظهره مقسم طولياً وقاعدته مضلعة بخطوط رفيعة، والطرف ينحني إلى الأسفل.",
+    "image": "https://atrazakw.shop/images/product_1786937142769_0_fum60.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937142769_0_fum60.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937142769_0_fum60.jpg"
+    ],
+    "slug": "67-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "أزرق رمادي فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 68,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية منحني بيج مع كرسيين",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937168577_0_a2xjm.jpg",
+    "description": "كنب بزاوية دائرية بدل القائمة، بقماش مخملي بيج، ومعه كرسيان بلون برتقالي محروق ومخدات من اللونين.",
+    "image": "https://atrazakw.shop/images/product_1786937168577_0_a2xjm.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937168577_0_a2xjm.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937168577_0_a2xjm.jpg"
+    ],
+    "slug": "68-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية منحنية مع كرسيين",
+      "اللون": "بيج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 69,
-    "name": "كنب الكويت",
+    "name": "كنب صالة رمادي بيج بقطعتين",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937206710_0_py0as.jpg",
+    "description": "قطعتان من الكنب بمقاعد منفصلة ومخدات خلفية ممتلئة، موضوعتان على شكل زاوية. القماش كتاني بلون رمادي مائل للبيج.",
+    "image": "https://atrazakw.shop/images/product_1786937206710_0_py0as.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937206710_0_py0as.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937206710_0_py0as.jpg"
+    ],
+    "slug": "69-knb-alkwyt",
+    "specs": {
+      "الشكل": "قطعتان على شكل زاوية",
+      "اللون": "رمادي بيج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 70,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية كبير رمادي فاتح مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937236509_0_mipr4.jpg",
+    "description": "كنب زاوية بثلاثة أضلاع، مقاعده ومخداته متحركة وممتلئة، وطرفه جلسة ممدودة. مناسب لغرفة التلفزيون والجلوس الطويل.",
+    "image": "https://atrazakw.shop/images/product_1786937236509_0_mipr4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937236509_0_mipr4.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937236509_0_mipr4.jpg"
+    ],
+    "slug": "70-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاثة أضلاع مع شيزلونج",
+      "اللون": "رمادي فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 71,
-    "name": "كنب الكويت",
+    "name": "كنب صالة رمادي بخطوط طولية كاملة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937270517_0_bg0x4.jpg",
+    "description": "كنبة طويلة خطوطها الطولية متصلة من الظهر إلى المقعد ثم القاعدة، بمسند جانبي مدرج. القماش رمادي فاتح لامع قليلاً.",
+    "image": "https://atrazakw.shop/images/product_1786937270517_0_bg0x4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937270517_0_bg0x4.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937270517_0_bg0x4.jpg"
+    ],
+    "slug": "71-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم طويل",
+      "اللون": "رمادي فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 72,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية رمادي مضلع مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937302829_0_kq3iv.jpg",
+    "description": "كنب يمتد على ثلاثة أضلاع بظهر مقسم طولياً وحواف محددة بخيط داكن، مع جلسة ممدودة. مخدات رمادية وبنية.",
+    "image": "https://atrazakw.shop/images/product_1786937302829_0_kq3iv.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937302829_0_kq3iv.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937302829_0_kq3iv.jpg"
+    ],
+    "slug": "72-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاثة أضلاع مع شيزلونج",
+      "اللون": "رمادي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 73,
-    "name": "كنب الكويت",
+    "name": "طقم كنب رمادي مخملي مع كرسيين",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937328237_0_0nlc8.jpg",
+    "description": "كنبات وكرسيان بقماش مخملي رمادي، ظهرها ومساندها مقسمة إلى أضلاع عريضة ممتلئة. مخدات خردلية ورمادية.",
+    "image": "https://atrazakw.shop/images/product_1786937328237_0_0nlc8.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937328237_0_0nlc8.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937328237_0_0nlc8.jpg"
+    ],
+    "slug": "73-knb-alkwyt",
+    "specs": {
+      "الشكل": "طقم كنب مع كرسيين",
+      "اللون": "رمادي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 74,
-    "name": "كنب الكويت",
+    "name": "كنب مجلس بيج مضلع بقاعدة ذهبية",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937365121_0_knbjx.jpg",
+    "description": "كنب طويل متصل بطرفين منحنيين وظهر مقسم طولياً، على قاعدة وأرجل ذهبية، مع مخدات مربعة وأسطوانية.",
+    "image": "https://atrazakw.shop/images/product_1786937365121_0_knbjx.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937365121_0_knbjx.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937365121_0_knbjx.jpg"
+    ],
+    "slug": "74-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم طويل بطرفين منحنيين",
+      "اللون": "بيج",
+      "القاعدة": "ذهبية",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 75,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية رمادي مزرق كبير مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937393293_0_q3hni.jpg",
+    "description": "كنب يغطي ثلاثة جدران بمقاعد منفصلة ومخدات ظهر كبيرة وجلسة ممدودة. مناسب لغرفة معيشة واسعة.",
+    "image": "https://atrazakw.shop/images/product_1786937393293_0_q3hni.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937393293_0_q3hni.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937393293_0_q3hni.jpg"
+    ],
+    "slug": "75-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاثة أضلاع مع شيزلونج",
+      "اللون": "رمادي مزرق",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 76,
-    "name": "كنب الكويت",
+    "name": "جلسات منخفضة زرقاء بظهر مضلع",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937419950_0_dzrw8.jpg",
+    "description": "ثلاث جلسات منخفضة بلون أزرق مائل للأخضر، مقاعدها وظهرها مقسمة بخطوط عريضة، مع مخدات بيج وطاولات زاوية.",
+    "image": "https://atrazakw.shop/images/product_1786937419950_0_dzrw8.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937419950_0_dzrw8.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937419950_0_dzrw8.jpg"
+    ],
+    "slug": "76-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاث قطع منخفضة",
+      "اللون": "أزرق مائل للأخضر",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 77,
-    "name": "كنب الكويت",
+    "name": "جلسة منخفضة رمادية مع طقم طاولات",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937445860_0_52ct5.jpg",
+    "description": "جلسة زاوية منخفضة بقماش رمادي وظهر مضلع ومخدات أسطوانية، ومعها طاولة وسط وأربع طاولات صغيرة مكسوة من القماش نفسه بأسطح سوداء.",
+    "image": "https://atrazakw.shop/images/product_1786937445860_0_52ct5.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937445860_0_52ct5.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937445860_0_52ct5.jpg"
+    ],
+    "slug": "77-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية منخفضة",
+      "اللون": "رمادي",
+      "الإضافات": "طاولة وسط وأربع طاولات صغيرة",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 78,
-    "name": "كنب الكويت",
+    "name": "كنب بيج بطرف منحني وأرجل ذهبية",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937468376_0_tchx8.jpg",
+    "description": "كنبة طويلة بطرف دائري وظهر مقسم طولياً، بقماش مخملي بيج على أرجل ذهبية رفيعة. مخدات بيج وعنابية.",
+    "image": "https://atrazakw.shop/images/product_1786937468376_0_tchx8.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937468376_0_tchx8.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937468376_0_tchx8.jpg"
+    ],
+    "slug": "78-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم بطرف منحني",
+      "اللون": "بيج",
+      "الأرجل": "ذهبية",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 79,
-    "name": "كنب الكويت",
+    "name": "طقم كنب كابتونيه بيج وردي بأرجل خشب",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937494353_0_zkr5p.jpg",
+    "description": "ثلاث كنبات وكرسي بظهر مبطن بأزرار عميقة ومساند ملفوفة، على قاعدة خشبية فاتحة. مناسب للمجالس الكلاسيكية.",
+    "image": "https://atrazakw.shop/images/product_1786937494353_0_zkr5p.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937494353_0_zkr5p.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937494353_0_zkr5p.jpg"
+    ],
+    "slug": "79-knb-alkwyt",
+    "specs": {
+      "الشكل": "طقم ثلاث كنبات وكرسي",
+      "اللون": "بيج وردي",
+      "القاعدة": "خشب فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 80,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية كحلي بمساند كابتونيه",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937523070_0_sfebi.jpg",
+    "description": "كنب بثلاثة أضلاع بلون كحلي، مسند طرفه مبطن بأزرار، ومعه جلسة ممدودة ومخدات صفراء ومنقوشة.",
+    "image": "https://atrazakw.shop/images/product_1786937523070_0_sfebi.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937523070_0_sfebi.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937523070_0_sfebi.jpg"
+    ],
+    "slug": "80-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاثة أضلاع مع شيزلونج",
+      "اللون": "كحلي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 81,
-    "name": "كنب الكويت",
+    "name": "كنب صالة بيج بقطع مستقيمة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937549388_0_2a3i1.jpg",
+    "description": "قطع كنب مستقيمة بقماش بيج ممزوج ومساند جانبية منخفضة منحنية وأرجل داكنة قصيرة، مع مخدات بدرجات البيج والبني.",
+    "image": "https://atrazakw.shop/images/product_1786937549388_0_2a3i1.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937549388_0_2a3i1.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937549388_0_2a3i1.jpg"
+    ],
+    "slug": "81-knb-alkwyt",
+    "specs": {
+      "الشكل": "قطع مستقيمة منفصلة",
+      "اللون": "بيج ممزوج",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 82,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية جملي بظهر مضلع",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937576501_0_x0jd5.jpg",
+    "description": "كنب زاوية بقماش مخملي جملي، ظهره مقسم طولياً وطرفه بثنيات متدرجة، مع مخدات زرقاء وبيضاء.",
+    "image": "https://atrazakw.shop/images/product_1786937576501_0_x0jd5.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937576501_0_x0jd5.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937576501_0_x0jd5.jpg"
+    ],
+    "slug": "82-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "جملي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 83,
-    "name": "كنب الكويت",
+    "name": "كنب صالة رمادي بثلاثة أضلاع وظهر مضلع",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937602356_0_b6saa.jpg",
+    "description": "كنب رمادي يلتف حول الصالة بظهر مقسم طولياً، وعلى طرفه جلسة ممدودة مرتفعة على أرجل رفيعة. صورة أوسع للغرفة كاملة مع طاولتي وسط.",
+    "image": "https://atrazakw.shop/images/product_1786937602356_0_b6saa.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937602356_0_b6saa.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937602356_0_b6saa.jpg"
+    ],
+    "slug": "83-knb-alkwyt",
+    "specs": {
+      "الشكل": "ثلاثة أضلاع مع شيزلونج",
+      "اللون": "رمادي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 84,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية فيروزي بمخدات كثيرة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937629035_0_7uc3e.jpg",
+    "description": "كنب زاوية بلون فيروزي هادئ وظهر منخفض، مع صف من المخدات البيج والمنقوشة على الضلعين.",
+    "image": "https://atrazakw.shop/images/product_1786937629035_0_7uc3e.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937629035_0_7uc3e.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937629035_0_7uc3e.jpg"
+    ],
+    "slug": "84-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "فيروزي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 85,
-    "name": "كنب الكويت",
+    "name": "كنب أبيض بأضلاع عريضة بارزة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937650423_0_54nx0.jpg",
+    "description": "كنبة مقسمة كلها إلى أضلاع عريضة ممتلئة من الظهر إلى المقعد والمساند، بقماش أبيض ناعم وبلا أرجل ظاهرة.",
+    "image": "https://atrazakw.shop/images/product_1786937650423_0_54nx0.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937650423_0_54nx0.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937650423_0_54nx0.jpg"
+    ],
+    "slug": "85-knb-alkwyt",
+    "specs": {
+      "الشكل": "كنبة مستقيمة",
+      "اللون": "أبيض",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 86,
-    "name": "كنب الكويت",
+    "name": "كنب أبيض مودرن مع شيزلونج",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937669586_0_09qaf.jpg",
+    "description": "كنب بمقعدين وجلسة ممدودة، بظهر منخفض وقاعدة رفيعة مرتفعة قليلاً عن الأرض. القماش أبيض كريمي.",
+    "image": "https://atrazakw.shop/images/product_1786937669586_0_09qaf.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937669586_0_09qaf.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937669586_0_09qaf.jpg"
+    ],
+    "slug": "86-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم مع شيزلونج",
+      "اللون": "أبيض كريمي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 87,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية بنفسجي فاتح",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937713378_0_0gz3f.jpg",
+    "description": "كنب زاوية بقماش مخملي بنفسجي فاتح، مساند يده عريضة ومنخفضة، وظهره مخدات كبيرة، مع مخدات بيضاء صغيرة.",
+    "image": "https://atrazakw.shop/images/product_1786937713378_0_0gz3f.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937713378_0_0gz3f.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937713378_0_0gz3f.jpg"
+    ],
+    "slug": "87-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية",
+      "اللون": "بنفسجي فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 88,
-    "name": "كنب الكويت",
+    "name": "كنب رمادي فاتح مع شيزلونج بأرجل خشب",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937733054_0_v8xqb.jpg",
+    "description": "كنب بمقاعد منفصلة وجلسة ممدودة على أرجل خشبية فاتحة، ومخداته الخلفية متحركة. الصورة مع مخدات كحلية وصفراء.",
+    "image": "https://atrazakw.shop/images/product_1786937733054_0_v8xqb.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937733054_0_v8xqb.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937733054_0_v8xqb.jpg"
+    ],
+    "slug": "88-knb-alkwyt",
+    "specs": {
+      "الشكل": "مستقيم مع شيزلونج",
+      "اللون": "رمادي فاتح",
+      "الأرجل": "خشب فاتح",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 89,
-    "name": "كنب الكويت",
+    "name": "كنب زاوية كريمي كبير لصالة واسعة",
     "price": "35",
     "category": "kanab",
-    "description": "Iيوجد لدينا :\n✨️تفصال جميع انواع الجلسات✨️جميع انواع الخامات✨️\n✨️اسفنج البغلي✨️خدمة المنازل✨️توصيل لجميع مناطق الكويت✨️",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937753634_0_jxvn7.jpg",
+    "description": "كنب زاوية طويل بمقاعد ومخدات منفصلة ومسند طرفي منحنٍ، بقماش كريمي، مع مخدات قرميدية ورمادية داكنة.",
+    "image": "https://atrazakw.shop/images/product_1786937753634_0_jxvn7.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1786937753634_0_jxvn7.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1786937753634_0_jxvn7.jpg"
+    ],
+    "slug": "89-knb-alkwyt",
+    "specs": {
+      "الشكل": "زاوية على جدارين",
+      "اللون": "كريمي",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 90,
-    "name": "سجاد حفر يدوي بإطار ونقشات أطراف",
+    "name": "سجاد صالة بيج بإطار أسود ونقشات أطراف",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بإطار محفور ونقشات على الأطراف، مناسب للصالات والديوانيات الواسعة. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370188425_0_1coxa.jpg",
+    "description": "قطعة كبيرة لصالة استقبال طويلة: أرضية بيج تحيط بها حافة سوداء متموجة، وعند الطرف زخرفة أوراق بنية بارزة. فُرشت على أرضية رخامية تحت طاولتي وسط وبين كنبين متقابلين، وتظهر حوافها المشكّلة على الرخام.",
+    "image": "https://atrazakw.shop/images/product_1787370188425_0_1coxa.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370188425_0_1coxa.jpg"
+      "https://atrazakw.shop/images/product_1787370188425_0_1coxa.jpg"
     ],
     "slug": "90-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "أسود وبني",
+      "نوع النقشة": "إطار مشكّل وزخرفة أطراف",
+      "يناسب": "الصالات وقاعات الاستقبال الطويلة"
+    }
   },
   {
     "id": 91,
-    "name": "سجاد حفر بإطار مزدوج ونقشة وسطية",
+    "name": "سجاد ديوانية بيج بإطار حلقات كحلي ودائرة وسطية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بإطار مزدوج محفور ونقشة دائرية في الوسط. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370229196_0_ilewe.jpg",
+    "description": "سجاد بيج لديوانية فيه مستطيل منقوش: إطار من حلقات كحلية متصلة، ومربعات صغيرة بنقاط كحلية تملأ المساحة، ودائرة مزخرفة في الوسط. لون المساند والتكايات من لون الأرضية، فتبدو النقشة كأنها سجادة موضوعة فوق الفرش.",
+    "image": "https://atrazakw.shop/images/product_1787370229196_0_ilewe.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370229196_0_ilewe.jpg"
+      "https://atrazakw.shop/images/product_1787370229196_0_ilewe.jpg"
     ],
     "slug": "91-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "كحلي وكريمي",
+      "نوع النقشة": "إطار حلقات ودائرة وسطية ونقاط",
+      "يناسب": "الديوانيات المستطيلة"
+    }
   },
   {
     "id": 92,
-    "name": "سجاد حفر يدوي بنقشة أغصان وزهور",
+    "name": "سجاد حفر يدوي بنقشة أغصان وزهور زرقاء",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد فاتح بنقشة أغصان وزهور محفورة بألوان متعددة. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370256550_0_t3fip.jpg",
+    "description": "نقشة أغصان طويلة تمتد على طول الديوانية بدل أن تتجمع في الوسط: زهور زرقاء، وأوراق كحلية وعنابية، ودائرة مجدولة بخيوط ذهبية، على أرضية كريمية. الجلسات في الصورة خشبية بقماش مزخرف قريب من ألوان النقشة.",
+    "image": "https://atrazakw.shop/images/product_1787370256550_0_t3fip.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370256550_0_t3fip.jpg"
+      "https://atrazakw.shop/images/product_1787370256550_0_t3fip.jpg"
     ],
     "slug": "92-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "كريمي",
+      "ألوان النقشة": "أزرق وكحلي وعنابي وذهبي",
+      "نوع النقشة": "أغصان وزهور ممتدة",
+      "يناسب": "الديوانيات الكبيرة والطويلة"
+    }
   },
   {
     "id": 93,
-    "name": "سجاد حفر بنقشة أرابيسك خضراء",
+    "name": "سجاد حفر كريمي بنقشة أرابيسك خضراء",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بنقشة أرابيسك محفورة باللون الأخضر في الوسط. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370294742_0_7le8q.jpg",
+    "description": "نقشة أرابيسك متشابكة بلون أخضر زيتي واحد على سجاد كريمي، في وسط ديوانية بمساند خضراء وتكايات كريمية. استعمال لون المساند في النقشة يربط الفرش بالجلسات من دون إضافة لون ثالث.",
+    "image": "https://atrazakw.shop/images/product_1787370294742_0_7le8q.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370294742_0_7le8q.jpg"
+      "https://atrazakw.shop/images/product_1787370294742_0_7le8q.jpg"
     ],
     "slug": "93-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "كريمي",
+      "ألوان النقشة": "أخضر زيتي",
+      "نوع النقشة": "أرابيسك وسطي",
+      "يناسب": "ديوانية بمساند خضراء أو بيج"
+    }
   },
   {
     "id": 94,
-    "name": "سجاد حفر بإطار هندسي ونقشة نجمية",
+    "name": "سجاد ديوانية كحلي وأبيض بنقشة هندسية وإطار متشابك",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد أبيض بإطار هندسي محفور ونقشة نجمية في الوسط. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370323870_0_bjh1n.jpg",
+    "description": "قطعة كبيرة تغطي معظم أرضية الديوانية: زهرة هندسية بخطوط كحلية تخرج من دائرة في الوسط، وزوايا بحلزونات زرقاء، وإطار عريض من دوائر متشابكة بالأبيض والكحلي. خطوط بنية رفيعة تفصل بين الإطار والوسط.",
+    "image": "https://atrazakw.shop/images/product_1787370323870_0_bjh1n.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370323870_0_bjh1n.jpg"
+      "https://atrazakw.shop/images/product_1787370323870_0_bjh1n.jpg"
     ],
     "slug": "94-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "أبيض كريمي",
+      "ألوان النقشة": "كحلي وأزرق وبني",
+      "نوع النقشة": "هندسية بإطار عريض متشابك",
+      "يناسب": "الديوانيات الواسعة"
+    }
   },
   {
     "id": 95,
-    "name": "سجاد حفر مثمّن بإطار أوراق",
+    "name": "سجاد حفر مثمّن بإطار أسود وأوراق خضراء",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بشكل مثمّن بإطار محفور ونقشة أوراق خضراء على الأطراف. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370351657_0_wgzh8.jpg",
+    "description": "سجادة بحواف دائرية وإطار مثمّن من خطين أسودين، تتخللهما أوراق خضراء محفورة بعروقها. الوسط فاتح وخالٍ، فيصلح لوضع طاولة من دون أن تغطي النقشة. الصورة من الورشة قبل التسليم.",
+    "image": "https://atrazakw.shop/images/product_1787370351657_0_wgzh8.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370351657_0_wgzh8.jpg"
+      "https://atrazakw.shop/images/product_1787370351657_0_wgzh8.jpg"
     ],
     "slug": "95-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي فاتح مائل للبيج",
+      "ألوان النقشة": "أسود وأخضر",
+      "نوع النقشة": "إطار مثمّن بأوراق",
+      "يناسب": "تحت طاولة الوسط في الصالة أو المجلس"
+    }
   },
   {
     "id": 96,
-    "name": "سجاد حفر بنقشة أرابيسك سوداء",
+    "name": "سجاد ديوانية بنقشة أرابيسك سوداء وحد ذهبي",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بنقشة أرابيسك محفورة باللون الأسود. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370375868_0_n2luq.jpg",
+    "description": "نقشة أرابيسك عريضة في وسط ديوانية: خطوط سوداء على حشوة كريمية، يحيط بها خط ذهبي، على أرضية بنية فاتحة. المساند كحلية داكنة تقترب من سواد النقشة. الخط الذهبي يفصل النقشة عن الأرضية ويزيد وضوحها.",
+    "image": "https://atrazakw.shop/images/product_1787370375868_0_n2luq.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370375868_0_n2luq.jpg"
+      "https://atrazakw.shop/images/product_1787370375868_0_n2luq.jpg"
     ],
     "slug": "96-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بني فاتح",
+      "ألوان النقشة": "أسود وكريمي وذهبي",
+      "نوع النقشة": "أرابيسك وسطي بحد ذهبي",
+      "يناسب": "ديوانية بمساند داكنة"
+    }
   },
   {
     "id": 97,
-    "name": "سجاد ديوانية رمادي بنقشة وسطية",
+    "name": "سجاد ديوانية رمادي بنقشة وسطية بيضاء وكحلية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد رمادي للديوانية بنقشة حفر بالأبيض والأسود في الوسط. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370406987_0_st6ms.jpg",
+    "description": "سجاد رمادي مائل للبني لديوانية طويلة، تتوسطه نقشة مدببة بالأبيض وحواف كحلية. المساند والتكايات مخملية كحلية بلون حواف النقشة. حجم النقشة متوسط، فبقيت مساحة سادة واسعة للجلوس على الأرض.",
+    "image": "https://atrazakw.shop/images/product_1787370406987_0_st6ms.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370406987_0_st6ms.jpg"
+      "https://atrazakw.shop/images/product_1787370406987_0_st6ms.jpg"
     ],
     "slug": "97-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي مائل للبني",
+      "ألوان النقشة": "أبيض وكحلي",
+      "نوع النقشة": "وسطية مدببة",
+      "يناسب": "الديوانيات الطويلة بمساند كحلية"
+    }
   },
   {
     "id": 98,
-    "name": "سجاد حفر بنقشة دائرية وسطية",
+    "name": "سجاد ديوانية بني بنقشة دائرية بيضاء وذهبية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بنقشة دائرية محفورة بالأبيض في وسط الديوانية. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370437776_0_7l67r.jpg",
+    "description": "نقشة دائرية بيضاء تتخللها خيوط ذهبية على سجاد بني فاتح، في ديوانية بمساند وردية فاتحة وتكايات على قواعد خشبية وإطار خشبي مزخرف. الشكل الدائري يناسب الغرف المربعة لأن المسافة حوله متساوية من كل جهة.",
+    "image": "https://atrazakw.shop/images/product_1787370437776_0_7l67r.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370437776_0_7l67r.jpg"
+      "https://atrazakw.shop/images/product_1787370437776_0_7l67r.jpg"
     ],
     "slug": "98-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بني فاتح",
+      "ألوان النقشة": "أبيض وذهبي",
+      "نوع النقشة": "دائرية وسطية",
+      "يناسب": "الديوانيات المربعة"
+    }
   },
   {
     "id": 99,
-    "name": "سجاد حفر بإطار أسود ونقشة ذهبية",
+    "name": "سجاد ديوانية بيج بإطار داكن ونقشة ذهبية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد فاتح بإطار محفور باللون الأسود ونقشة ذهبية في الوسط. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370468885_0_9cf3p.jpg",
+    "description": "مستطيل منقوش داخل فرش بيج: إطار بزخرفة متموجة رمادية داكنة على أرضية بيضاء، وخطوط ذهبية تحد الإطار من الجهتين، ونقشة كبيرة في الوسط بالرمادي والذهبي. مساند الديوانية رمادية داكنة بلون الإطار.",
+    "image": "https://atrazakw.shop/images/product_1787370468885_0_9cf3p.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370468885_0_9cf3p.jpg"
+      "https://atrazakw.shop/images/product_1787370468885_0_9cf3p.jpg"
     ],
     "slug": "99-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "رمادي داكن وذهبي وأبيض",
+      "نوع النقشة": "إطار مزخرف ونقشة وسطية",
+      "يناسب": "ديوانية بمساند رمادية"
+    }
   },
   {
     "id": 100,
-    "name": "سجاد حفر رمادي بإطار هندسي",
+    "name": "سجاد صالة رمادي بإطار هندسي وعقدة زوايا",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد رمادي بإطار هندسي محفور حول منطقة الطاولة. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370515576_0_c4pwl.jpg",
+    "description": "سجاد رمادي فاتح لصالة بكنب رمادي منحنٍ، يحيط به خطان داكنان يلتقيان عند الزوايا في عقدة هندسية متشابكة. الوسط سادة تحت طاولة رخامية مستديرة، والنقشة كلها في الأطراف فتبقى ظاهرة.",
+    "image": "https://atrazakw.shop/images/product_1787370515576_0_c4pwl.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370515576_0_c4pwl.jpg"
+      "https://atrazakw.shop/images/product_1787370515576_0_c4pwl.jpg"
     ],
     "slug": "100-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي فاتح",
+      "ألوان النقشة": "رمادي داكن",
+      "نوع النقشة": "إطار هندسي بعقدة في الزوايا",
+      "يناسب": "الصالات الحديثة"
+    }
   },
   {
     "id": 101,
-    "name": "سجاد حفر أزرق بنقشات هندسية ذهبية",
+    "name": "سجاد ديوانية أزرق بنجمة إسلامية ذهبية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد أزرق بنقشات هندسية وإطار محفور باللون الذهبي. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370610208_0_1qpu3.jpg",
+    "description": "سجاد أزرق ملكي لديوانية بجدران خشبية، عليه دائرتان من زخرفة النجمة الإسلامية بلون ذهبي فاتح، وإطار بخطين تتخلله نجوم. تكرار الدائرة مرتين يناسب طول الديوانية أكثر من نقشة واحدة في الوسط.",
+    "image": "https://atrazakw.shop/images/product_1787370610208_0_1qpu3.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370610208_0_1qpu3.jpg"
+      "https://atrazakw.shop/images/product_1787370610208_0_1qpu3.jpg"
     ],
     "slug": "101-sjad-trky-tfsyl",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "أزرق ملكي",
+      "ألوان النقشة": "ذهبي فاتح",
+      "نوع النقشة": "دائرتان بنجمة إسلامية وإطار",
+      "يناسب": "الديوانيات التراثية المستطيلة"
+    }
   },
   {
     "id": 102,
-    "name": "سجاد حفر منقّط بنقشة وسطية",
+    "name": "سجاد حفر بيج بمعينات خضراء ونقشة وسطية",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بنقاط محفورة ونقشة وإطار باللون الأخضر الرمادي. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370660227_0_93w3w.jpg",
+    "description": "قطعة بيج مقسومة بخطوط محفورة إلى مربعات، عند كل تقاطع معيّن أخضر صغير. في الوسط نقشة أرابيسك خضراء، وعلى الطرف إطار عريض بيج رمادي بتموج أخضر متشابك. الصورة من الورشة بعد الانتهاء من الحفر.",
+    "image": "https://atrazakw.shop/images/product_1787370660227_0_93w3w.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370660227_0_93w3w.jpg"
+      "https://atrazakw.shop/images/product_1787370660227_0_93w3w.jpg"
     ],
     "slug": "102-tfsyl-sjad",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "أخضر رمادي",
+      "نوع النقشة": "مربعات بمعينات ونقشة وسطية وإطار",
+      "يناسب": "الديوانيات والصالات الواسعة"
+    }
   },
   {
     "id": 103,
-    "name": "سجاد حفر كحلي بنقشة وإطار ذهبي",
+    "name": "سجاد ديوانية كحلي بنقشة وإطار ذهبي",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد كحلي بنقشة وسطية وإطار محفور باللون الذهبي. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370708197_0_hw2da.jpg",
+    "description": "سجاد كحلي من الجدار إلى الجدار في ديوانية بمساند كريمية، تتوسطه نقشة أرابيسك بلون ذهبي فاتح ويحيط بها خطان مستقيمان يتقاطعان عند المنتصف. لونان فقط في المكان كله، الكحلي والكريمي الذهبي.",
+    "image": "https://atrazakw.shop/images/product_1787370708197_0_hw2da.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370708197_0_hw2da.jpg"
+      "https://atrazakw.shop/images/product_1787370708197_0_hw2da.jpg"
     ],
     "slug": "103-sjad-aldjyj",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "كحلي",
+      "ألوان النقشة": "ذهبي فاتح",
+      "نوع النقشة": "أرابيسك وسطي وإطار بخطين",
+      "يناسب": "ديوانية بمساند كريمية"
+    }
   },
   {
     "id": 104,
     "name": "سجاد حفر بإطار مفتاح يوناني",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بإطار محفور بنقشة المفتاح اليوناني. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370761492_0_r4qsq.jpg",
+    "description": "عمل لصالة بكنب أبيض ومخدات برتقالية: سجاد بيج زواياه مفرّغة على شكل مفتاح يوناني بلون قرميدي. صورة ثانية للعمل نفسه في صفحة السجاد بإطار المفتاح اليوناني البرتقالي.",
+    "image": "https://atrazakw.shop/images/product_1787370761492_0_r4qsq.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370761492_0_r4qsq.jpg"
+      "https://atrazakw.shop/images/product_1787370761492_0_r4qsq.jpg"
     ],
     "slug": "104-sjad-hfr-qta",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "قرميدي",
+      "نوع النقشة": "مفتاح يوناني مفرّغ في الزوايا",
+      "يناسب": "الصالات بكنب أبيض أو بيج"
+    },
+    "canonicalOf": 137
   },
   {
     "id": 105,
-    "name": "سجاد حفر بزخرفة مورّدة",
+    "name": "سجاد حفر بيج بنقشة لوزة وأغصان مورّدة",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد بيج بزخرفة محفورة داكنة مع ورود زرقاء. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370809617_0_h08vh.jpg",
+    "description": "قطعة طويلة بيج ذهبي عليها نقشة على شكل لوزة داخلها أغصان، وتخرج منها زهرة كبيرة بالأزرق الرمادي والبني. يحيط بالسجادة شريط ذهبي ثم حافة كحلية. فُرشت في صالة جديدة والكنب ما زال مغلفاً.",
+    "image": "https://atrazakw.shop/images/product_1787370809617_0_h08vh.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370809617_0_h08vh.jpg"
+      "https://atrazakw.shop/images/product_1787370809617_0_h08vh.jpg"
     ],
     "slug": "105-sjad-zkhrfh",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج ذهبي",
+      "ألوان النقشة": "أزرق رمادي وبني وذهبي",
+      "نوع النقشة": "لوزة وأغصان مورّدة",
+      "يناسب": "الصالات والمجالس الطويلة"
+    }
   },
   {
     "id": 106,
-    "name": "سجاد حفر بإطار وزوايا مزخرفة",
+    "name": "سجاد حفر أبيض بإطار أوراق وزوايا مزخرفة",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد فاتح بإطار محفور وزوايا مزخرفة بالأسود والرمادي. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370860818_0_4pfrz.jpg",
+    "description": "إطار عريض من أوراق ملتفة بالأبيض والأزرق الرمادي ولمسات سوداء على أرضية بيج، يحد وسطاً أبيض سادة بخط أسود. الزخرفة أكبر عند الزوايا. يناسب من يريد النقشة كلها على الأطراف والوسط فارغاً للطاولة.",
+    "image": "https://atrazakw.shop/images/product_1787370860818_0_4pfrz.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1787370860818_0_4pfrz.jpg"
+      "https://atrazakw.shop/images/product_1787370860818_0_4pfrz.jpg"
     ],
     "slug": "106-sjad-atarat",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "أبيض في الوسط وبيج في الإطار",
+      "ألوان النقشة": "أزرق رمادي وأبيض وأسود",
+      "نوع النقشة": "إطار أوراق وزوايا مزخرفة",
+      "يناسب": "تحت طاولة كبيرة في المجلس"
+    }
   },
   {
     "id": 107,
-    "name": "تفصيل سجاد حفر يدوي للديوانيات",
+    "name": "تفصيل سجاد حفر يدوي للديوانيات والصالات",
     "price": "15",
     "category": "naqshat",
-    "description": "نماذج من تفصيل سجاد الحفر اليدوي للديوانيات: نقشات وسطية وإطارات وأطراف بألوان مختلفة، مع عينات الألوان المتوفرة. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771172482_0_x7odp.jpg",
+    "description": "أعمال من تفصيل سجاد الحفر اليدوي بأشكال مختلفة: دائرة كحلية في مدخل ديوانية، وإطار بخطوط سوداء على رمادي، وزوايا مشطوفة بالبني والأزرق، وإطار كحلي وذهبي بزوايا مقوسة. وفيها لوحتا عينات لاختيار لون الأرضية ولون النقشة.",
+    "image": "https://atrazakw.shop/images/product_1791771172482_0_x7odp.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771172482_0_x7odp.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771175163_1_89yqz.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771177600_2_kc0a9.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771179849_3_52j2p.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771181941_4_01il5.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771183735_5_0z46k.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771185571_6_yj3vv.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771187419_7_hp0u9.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771189158_8_d8cin.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771190766_9_6lrnd.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791771192541_10_sadhb.jpg"
+      "https://atrazakw.shop/images/product_1791771172482_0_x7odp.jpg",
+      "https://atrazakw.shop/images/product_1791771175163_1_89yqz.jpg",
+      "https://atrazakw.shop/images/product_1791771177600_2_kc0a9.jpg",
+      "https://atrazakw.shop/images/product_1791771179849_3_52j2p.jpg",
+      "https://atrazakw.shop/images/product_1791771181941_4_01il5.jpg",
+      "https://atrazakw.shop/images/product_1791771183735_5_0z46k.jpg",
+      "https://atrazakw.shop/images/product_1791771185571_6_yj3vv.jpg",
+      "https://atrazakw.shop/images/product_1791771187419_7_hp0u9.jpg",
+      "https://atrazakw.shop/images/product_1791771189158_8_d8cin.jpg",
+      "https://atrazakw.shop/images/product_1791771190766_9_6lrnd.jpg",
+      "https://atrazakw.shop/images/product_1791771192541_10_sadhb.jpg"
     ],
     "slug": "107-sjad-trky-tfsyl-dywanyat",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي وبيج وبني حسب الصورة",
+      "ألوان النقشة": "كحلي وأسود وذهبي وأبيض",
+      "نوع النقشة": "وسطية وإطارات وزوايا",
+      "يناسب": "الديوانيات والصالات"
+    }
   },
   {
     "id": 108,
-    "name": "تفصيل كنب داخل الكويت",
+    "name": "تفصيل كنب صالات وديوانيات",
     "price": "35",
     "category": "kanab",
-    "description": "تفصيل كنب ديوانيات داخل الكويت باجمل الاسعار تنجيد كنب",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791772998813_0_pnwj2.jpg",
+    "description": "سبع صور لأعمال كنب بأشكال مختلفة: زاوية بنفسجية وفيروزية وكريمية، وكنب مع جلسة ممدودة، وطقم رمادي بحواف ذهبية. اختر الشكل من الصور وحدد الطول واللون.",
+    "image": "https://atrazakw.shop/images/product_1791772998813_0_pnwj2.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791772998813_0_pnwj2.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773000650_1_5nep6.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773002377_2_dbtsq.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773003915_3_7ruz4.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773005554_4_p4dqx.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773007298_5_bqrab.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773009034_6_kz81f.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1791772998813_0_pnwj2.jpg",
+      "https://atrazakw.shop/images/product_1791773000650_1_5nep6.jpg",
+      "https://atrazakw.shop/images/product_1791773002377_2_dbtsq.jpg",
+      "https://atrazakw.shop/images/product_1791773003915_3_7ruz4.jpg",
+      "https://atrazakw.shop/images/product_1791773005554_4_p4dqx.jpg",
+      "https://atrazakw.shop/images/product_1791773007298_5_bqrab.jpg",
+      "https://atrazakw.shop/images/product_1791773009034_6_kz81f.jpg"
+    ],
+    "slug": "108-tfsyl-knb-dakhl-alkwyt",
+    "specs": {
+      "الشكل": "زاوية ومستقيم وأطقم",
+      "اللون": "حسب الطلب",
+      "الخدمة": "تفصيل وتنجيد",
+      "الحشوة": "إسفنج البغلي"
+    }
   },
   {
     "id": 109,
-    "name": "ستائر الكويت تفصيل باجمل الاسعار",
+    "name": "تفصيل ستائر ويفي وزيبرا وشيفون",
     "price": "9",
     "category": "sitar",
-    "description": "تفصيل ستائر باجمل الاسعار وافخم انواع تركيب جميع انواع ستائر الرول",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773968791_0_xn2x5.jpg",
+    "description": "سبعة أعمال: شيفون ويفي أبيض لنافذة ولصالة دائرية، وستارة زيبرا رمادية، وشيفون مع جوانب بنية، وستائر ويفي زيتية خلف الكنب. يُؤخذ المقاس في الموقع قبل التفصيل.",
+    "image": "https://atrazakw.shop/images/product_1791773968791_0_xn2x5.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773968791_0_xn2x5.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773970592_1_m0hm2.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773972524_2_gp6m6.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773974367_3_ok0w2.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773976310_4_9bk80.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773978155_5_xfzub.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791773979680_6_ewid6.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1791773968791_0_xn2x5.jpg",
+      "https://atrazakw.shop/images/product_1791773970592_1_m0hm2.jpg",
+      "https://atrazakw.shop/images/product_1791773972524_2_gp6m6.jpg",
+      "https://atrazakw.shop/images/product_1791773974367_3_ok0w2.jpg",
+      "https://atrazakw.shop/images/product_1791773976310_4_9bk80.jpg",
+      "https://atrazakw.shop/images/product_1791773978155_5_xfzub.jpg",
+      "https://atrazakw.shop/images/product_1791773979680_6_ewid6.jpg"
+    ],
+    "slug": "109-stayr-alkwyt-tfsyl-bajml-alasaar",
+    "specs": {
+      "النوع": "ويفي وزيبرا وشيفون",
+      "اللون": "حسب الطلب",
+      "المكان": "الصالات والغرف"
+    }
   },
   {
     "id": 110,
-    "name": "سجاد ديوانية بنقشة حفر وعينات ألوان",
+    "name": "عينات ألوان سجاد الديوانيات مع أعمال منفذة",
     "price": "15",
     "category": "naqshat",
-    "description": "سجاد ديوانيات بنقشات حفر وسطية، مع عينات ألوان السجاد المتوفرة للاختيار. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855010249_0_qrhnc.jpg",
+    "description": "لوحات عينات لاختيار لون سجاد الديوانية قبل الحفر، من البيج والرمادي إلى الكحلي والعنابي والأخضر، مع ثلاثة أعمال منفذة تُظهر اللون بعد الفرش: رمادي داكن بنقشة كحلية، وبيج بنقشة بنية، وبيج ذهبي بنقشة سوداء. اختر رقم اللون من اللوحة وأرسله مع المقاس.",
+    "image": "https://atrazakw.shop/images/product_1791855010249_0_qrhnc.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855010249_0_qrhnc.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855012953_1_2xa9h.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855015498_2_co9b4.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855017645_3_kzhjh.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855019903_4_qmzno.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855022381_5_f8l5q.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855025740_6_zc5bd.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855028608_7_wai4r.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855031167_8_0i1as.jpg"
+      "https://atrazakw.shop/images/product_1791855010249_0_qrhnc.jpg",
+      "https://atrazakw.shop/images/product_1791855012953_1_2xa9h.jpg",
+      "https://atrazakw.shop/images/product_1791855015498_2_co9b4.jpg",
+      "https://atrazakw.shop/images/product_1791855017645_3_kzhjh.jpg",
+      "https://atrazakw.shop/images/product_1791855019903_4_qmzno.jpg",
+      "https://atrazakw.shop/images/product_1791855022381_5_f8l5q.jpg",
+      "https://atrazakw.shop/images/product_1791855025740_6_zc5bd.jpg",
+      "https://atrazakw.shop/images/product_1791855028608_7_wai4r.jpg",
+      "https://atrazakw.shop/images/product_1791855031167_8_0i1as.jpg"
     ],
     "slug": "110-sjad-llbya-fy-alkwyt",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "يُختار من لوحات العينات",
+      "ألوان النقشة": "حسب الطلب",
+      "نوع النقشة": "وسطية",
+      "يناسب": "اختيار ألوان الديوانية"
+    }
   },
   {
     "id": 111,
-    "name": "كنب الكويت",
+    "name": "كنب ديوانية بإطار خشب وقماش فاتح",
     "price": "5",
     "category": "kanab",
-    "description": "تفصيل كنب حق ديوانيات حق صالات استقبال حق مناسبات باجمل الاسعار",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855202447_0_qj0o7.jpg",
+    "description": "جلسات مرتفعة بإطار خشبي بني، بعضها بزخرفة مفرّغة على الجوانب وبعضها بخطوط مستقيمة، مع طاولات وسط وجانبية من الخشب نفسه. تصلح للديوانيات وصالات الاستقبال.",
+    "image": "https://atrazakw.shop/images/product_1791855202447_0_qj0o7.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855202447_0_qj0o7.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855204335_1_gwgrm.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855206209_2_zbjlw.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855207999_3_d6w65.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855209677_4_tysve.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1791855211310_5_l2rzc.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1791855202447_0_qj0o7.jpg",
+      "https://atrazakw.shop/images/product_1791855204335_1_gwgrm.jpg",
+      "https://atrazakw.shop/images/product_1791855206209_2_zbjlw.jpg",
+      "https://atrazakw.shop/images/product_1791855207999_3_d6w65.jpg",
+      "https://atrazakw.shop/images/product_1791855209677_4_tysve.jpg",
+      "https://atrazakw.shop/images/product_1791855211310_5_l2rzc.jpg"
+    ],
+    "slug": "111-knb-alkwyt",
+    "specs": {
+      "الشكل": "جلسات بإطار خشب",
+      "اللون": "قماش فاتح وخشب بني",
+      "الإضافات": "طاولات خشب"
+    }
   },
   {
     "id": 112,
-    "name": "جلسات ديوانية بإطار خشب مزخرف",
+    "name": "جلسات ديوانية بإطار خشب مزخرف وطاولات",
     "price": "65",
     "category": "diwaniya",
-    "description": "جلسات ديوانية مرتفعة بإطار خشب مزخرف ومقاعد ومساند فاتحة، تُفصَّل حسب طول الجدران.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473587673_0_vtx23.jpg",
+    "description": "جلسات ديوانية مرتفعة بإطار من الخشب البني: ظهر ومساند يد خشبية بزخارف محفورة أو خطوط مستقيمة، ومقاعد بقماش فاتح، ومخدات أسطوانية على الأطراف. بعض الأعمال معها طاولات جانبية وطاولة وسط من الخشب نفسه. تناسب المجالس التي يجلس فيها كبار السن لأنها أعلى من الجلسة الأرضية.",
+    "image": "https://atrazakw.shop/images/product_1792473587673_0_vtx23.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473587673_0_vtx23.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473589501_1_ogg77.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473591758_2_phldg.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473593392_3_feyd3.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473595132_4_u96jw.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473597180_5_jtd3d.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1792473598919_6_wbp3c.jpg"
+      "https://atrazakw.shop/images/product_1792473587673_0_vtx23.jpg",
+      "https://atrazakw.shop/images/product_1792473589501_1_ogg77.jpg",
+      "https://atrazakw.shop/images/product_1792473591758_2_phldg.jpg",
+      "https://atrazakw.shop/images/product_1792473593392_3_feyd3.jpg",
+      "https://atrazakw.shop/images/product_1792473595132_4_u96jw.jpg",
+      "https://atrazakw.shop/images/product_1792473597180_5_jtd3d.jpg",
+      "https://atrazakw.shop/images/product_1792473598919_6_wbp3c.jpg"
     ],
-    "slug": "112-knb-alkwyt"
+    "slug": "112-knb-alkwyt",
+    "specs": {
+      "النوع": "جلسات مرتفعة بإطار خشب",
+      "الزخرفة": "محفورة أو خطوط مستقيمة حسب الطلب",
+      "القماش": "فاتح مع مخدات أسطوانية",
+      "الإضافات": "طاولات جانبية وطاولة وسط",
+      "يناسب": "الديوانيات والمجالس الرسمية"
+    }
   },
   {
     "id": 113,
     "name": "نقشات حفر وسطية لسجاد الديوانيات",
     "price": "15",
     "category": "naqshat",
-    "description": "مجموعة نقشات حفر وسطية منفذة في ديوانيات بألوان أرضية مختلفة. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362891690_0_seju4.jpg",
+    "description": "مجموعة ديوانيات بنقشات وسطية على أرضيات مختلفة: بيج فاتح بنقشة بنية أمام وجار خشبي، ورمادي بنقشة كريمية وحد ذهبي، ورمادي داكن بنقشة كحلية، وقطعة بيضاء بإطار عنابي مفرّغ لصالة. مفيدة للمقارنة بين النقشة الفاتحة والداكنة.",
+    "image": "https://atrazakw.shop/images/product_1793362891690_0_seju4.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362891690_0_seju4.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362894276_1_fa3pf.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362896413_2_k3nqf.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362898250_3_uj7cz.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362900201_4_wv99c.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362902048_5_11sta.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362903785_6_d45ca.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362905527_7_6yeew.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793362907370_8_72u5k.jpg"
+      "https://atrazakw.shop/images/product_1793362891690_0_seju4.jpg",
+      "https://atrazakw.shop/images/product_1793362894276_1_fa3pf.jpg",
+      "https://atrazakw.shop/images/product_1793362896413_2_k3nqf.jpg",
+      "https://atrazakw.shop/images/product_1793362898250_3_uj7cz.jpg",
+      "https://atrazakw.shop/images/product_1793362900201_4_wv99c.jpg",
+      "https://atrazakw.shop/images/product_1793362902048_5_11sta.jpg",
+      "https://atrazakw.shop/images/product_1793362903785_6_d45ca.jpg",
+      "https://atrazakw.shop/images/product_1793362905527_7_6yeew.jpg",
+      "https://atrazakw.shop/images/product_1793362907370_8_72u5k.jpg"
     ],
     "slug": "113-sjad-trky-tfsyl-dywanyat",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "بيج ورمادي وأبيض حسب الصورة",
+      "ألوان النقشة": "بني وكحلي وكريمي وعنابي",
+      "نوع النقشة": "وسطية وإطار مفرّغ",
+      "يناسب": "الديوانيات والصالات"
+    }
   },
   {
     "id": 114,
-    "name": "كنب الكويت",
+    "name": "جلسات ديوانية بإطار خشب مع سجاد منقوش",
     "price": "35",
     "category": "kanab",
-    "description": "جدّد ديوانيتك بالفخامة والأناقة مع تشكيلتنا المميزة من سجاد الديوانيات ✨ تشكيلة واسعة من التصاميم الراقية والألوان المتناسقة التي تضيف لمسة من الجمال والرقي لمجالسك. جودة عالية، نعومة مميزة، وأناقة تليق بضيوفك. اجعل ديوانيتك عنواناً للفخامة والتميز، واختر السجاد الذي يعكس ذوقك! 🏡",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967831391_0_wrda7.jpg",
+    "description": "أعمال تجمع الجلسات بإطار خشبي وسجاد الديوانية بنقشة محفورة: أرضية رمادية داكنة بنقشة ذهبية، وبيج بنقشة بنية أمام وجار خشبي، وقطعة بيضاء بإطار عنابي.",
+    "image": "https://atrazakw.shop/images/product_1793967831391_0_wrda7.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967831391_0_wrda7.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967833729_1_12iaz.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967835670_2_jmrdk.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967837479_3_g9y6w.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967839106_4_uk4di.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967840892_5_j1mrf.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1793967831391_0_wrda7.jpg",
+      "https://atrazakw.shop/images/product_1793967833729_1_12iaz.jpg",
+      "https://atrazakw.shop/images/product_1793967835670_2_jmrdk.jpg",
+      "https://atrazakw.shop/images/product_1793967837479_3_g9y6w.jpg",
+      "https://atrazakw.shop/images/product_1793967839106_4_uk4di.jpg",
+      "https://atrazakw.shop/images/product_1793967840892_5_j1mrf.jpg"
+    ],
+    "slug": "114-knb-alkwyt",
+    "specs": {
+      "الشكل": "جلسات بإطار خشب",
+      "اللون": "قماش فاتح وخشب بني وأسود",
+      "يشمل": "الجلسات، والسجاد حسب الطلب"
+    }
   },
   {
     "id": 115,
-    "name": "ستائر الكويت تفصيل باجمل الاسعار",
+    "name": "تفصيل ستائر رول وزيبرا وقماش",
     "price": "15",
     "category": "sitar",
-    "description": "تفصيل ستائر رول تفصيل ستائر خام باجمل الاسعار",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967909165_0_vkwqs.jpg",
+    "description": "ستة أعمال تجمع ستارة زيبرا بخطوط رمادية لغرفة، وستائر شيفون بثنيات متساوية، وطبقتين من القماش والشيفون لغرفة بأرضية خشبية. أرسل صورة النافذة وعرضها.",
+    "image": "https://atrazakw.shop/images/product_1793967909165_0_vkwqs.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967909165_0_vkwqs.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967911037_1_fp7zl.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967912674_2_crgo6.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967914619_3_s06zh.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967916668_4_jzoq0.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793967918714_5_yf30r.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1793967909165_0_vkwqs.jpg",
+      "https://atrazakw.shop/images/product_1793967911037_1_fp7zl.jpg",
+      "https://atrazakw.shop/images/product_1793967912674_2_crgo6.jpg",
+      "https://atrazakw.shop/images/product_1793967914619_3_s06zh.jpg",
+      "https://atrazakw.shop/images/product_1793967916668_4_jzoq0.jpg",
+      "https://atrazakw.shop/images/product_1793967918714_5_yf30r.jpg"
+    ],
+    "slug": "115-stayr-alkwyt-tfsyl-bajml-alasaar",
+    "specs": {
+      "النوع": "رول وزيبرا وقماش",
+      "اللون": "حسب الطلب",
+      "المكان": "الصالات والغرف"
+    }
   },
   {
     "id": 116,
     "name": "سجاد ديوانيات بنقشات حفر يدوي متنوعة",
     "price": "15",
     "category": "naqshat",
-    "description": "أعمال سجاد ديوانيات بنقشات حفر يدوي متنوعة في الوسط وعلى الإطار. يُفصَّل حسب مقاس المكان واللون المطلوب، مع التوصيل والتركيب داخل الكويت.",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968002572_0_gc8wo.jpg",
+    "description": "عشر صور لسجاد ديوانيات بنقشات محفورة: نقشة ذهبية على رمادي داكن بين جلسات بقواعد خشبية، وإطار من أشكال سداسية ونجوم بالبني، ودائرة كريمية ونحاسية على أخضر مائل للأزرق، ونقشة كحلية أمام وجار بشرائح خشبية.",
+    "image": "https://atrazakw.shop/images/product_1793968002572_0_gc8wo.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968002572_0_gc8wo.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968004733_1_b98xb.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968006370_2_ud8p7.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968008214_3_c8rnn.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968010159_4_e2bd2.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968012102_5_66s29.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968013736_6_zxtx6.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968015679_7_yeotu.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968017635_8_10v8p.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1793968019888_9_x8bkp.jpg"
+      "https://atrazakw.shop/images/product_1793968002572_0_gc8wo.jpg",
+      "https://atrazakw.shop/images/product_1793968004733_1_b98xb.jpg",
+      "https://atrazakw.shop/images/product_1793968006370_2_ud8p7.jpg",
+      "https://atrazakw.shop/images/product_1793968008214_3_c8rnn.jpg",
+      "https://atrazakw.shop/images/product_1793968010159_4_e2bd2.jpg",
+      "https://atrazakw.shop/images/product_1793968012102_5_66s29.jpg",
+      "https://atrazakw.shop/images/product_1793968013736_6_zxtx6.jpg",
+      "https://atrazakw.shop/images/product_1793968015679_7_yeotu.jpg",
+      "https://atrazakw.shop/images/product_1793968017635_8_10v8p.jpg",
+      "https://atrazakw.shop/images/product_1793968019888_9_x8bkp.jpg"
     ],
     "slug": "116-sjad-trky",
-    "priceUnit": "للمتر"
+    "priceUnit": "للمتر",
+    "specs": {
+      "لون الأرضية": "رمادي وبني وبيج وأخضر مائل للأزرق",
+      "ألوان النقشة": "ذهبي وكريمي وبني وكحلي",
+      "نوع النقشة": "وسطية ودائرية وإطارات نجوم",
+      "يناسب": "الديوانيات"
+    }
   },
   {
     "id": 117,
@@ -1417,11 +2097,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "wijar",
-    "description": "وجار ديوانية بخلفية شاشة بألواح فاتحة، وعلى الجانبين رفوف عرض سوداء مضاءة لأدوات القهوة والتحف، مع قاعدة سفلية بطول الجدار. يُفصَّل حسب طول الجدار وارتفاعه، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "وجار ديوانية بخلفية من ألواح فاتحة مقسّمة بخطوط داكنة، تتوسطها شاشة كبيرة. على الجانبين مكتبتان باللون الأسود بخانات مضاءة لعرض الدلال والمباخر والراديو القديم، وتمتد أسفلهما قاعدة داكنة بطول الجدار خلف الجلسات الأرضية. يناسب من يريد جمع الشاشة وعرض القطع التراثية في جدار واحد.",
     "image": "https://atrazakw.shop/images/wijar/wijar-diwaniya-shasha-rufuf-sawda.jpg",
     "images": [
       "https://atrazakw.shop/images/wijar/wijar-diwaniya-shasha-rufuf-sawda.jpg"
-    ]
+    ],
+    "slug": "117-wjar-dywanyh-bkhlfyh-shashh-wrfwf-ard-swda",
+    "specs": {
+      "التصميم": "ألواح فاتحة ومكتبتان جانبيتان",
+      "الشاشة": "في الوسط على الألواح",
+      "العرض": "خانات مفتوحة على الجانبين بإضاءة",
+      "الألوان": "بيج وأسود وبني داكن",
+      "يناسب": "ديوانية بجلسات أرضية"
+    }
   },
   {
     "id": 118,
@@ -1429,11 +2117,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "wijar",
-    "description": "وجار دلال بتشطيب رخامي وإضاءة خلفية، برفوف للدلال والفناجين على جانبي الشاشة وخانات سفلية لأدوات القهوة. يُفصَّل حسب طول الجدار وارتفاعه، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "وجار دلال بتشطيب رخامي تتخلله إضاءة صفراء دافئة من الخلف. ثلاثة صفوف من الرفوف على كل جانب تتسع لعرض مجموعة كبيرة من الدلال، والشاشة في الوسط، وتحتها خانات مضاءة للفناجين والمباخر وأدوات القهوة. اختيار عملي لمن عنده دلال كثيرة ويريدها ظاهرة ومرتبة.",
     "image": "https://atrazakw.shop/images/wijar/wijar-dalal-rufuf-rukham.jpg",
     "images": [
       "https://atrazakw.shop/images/wijar/wijar-dalal-rufuf-rukham.jpg"
-    ]
+    ],
+    "slug": "118-wjar-dlal-brfwf-btshtyb-rkhamy-mda",
+    "specs": {
+      "التصميم": "واجهة رخامية بإضاءة خلفية",
+      "الشاشة": "في الوسط بين الرفوف",
+      "العرض": "ثلاثة رفوف على كل جانب وخانات سفلية",
+      "الألوان": "رخامي مائل للأصفر مع إضاءة دافئة",
+      "يناسب": "عرض الدلال وأدوات القهوة"
+    }
   },
   {
     "id": 119,
@@ -1441,11 +2137,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "wijar",
-    "description": "وجار ديوانية بلوح خشبي خلف الشاشة ومكتبتين خشب على الجانبين برفوف مضاءة، وقاعدة خشبية بطول الجدار. يُفصَّل حسب طول الجدار وارتفاعه، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "وجار ديوانية بلوح خشبي بعروق طولية خلف الشاشة، وعلى جانبيه مكتبتان خشبيتان من الأرض إلى أعلى الجدار برفوف مضاءة من الأسفل. القاعدة الخشبية تمتد بطول الجدار وتربط المكتبتين، والجدار بينهما فاتح فيخفف ثقل الخشب الداكن.",
     "image": "https://atrazakw.shop/images/wijar/wijar-diwaniya-khashab-maktabatain.jpg",
     "images": [
       "https://atrazakw.shop/images/wijar/wijar-diwaniya-khashab-maktabatain.jpg"
-    ]
+    ],
+    "slug": "119-wjar-dywanyh-khshb-bmktbtyn-mdatyn",
+    "specs": {
+      "التصميم": "لوح خشب خلف الشاشة ومكتبتان",
+      "الشاشة": "على اللوح الخشبي مع إضاءة خلفها",
+      "العرض": "رفوف مفتوحة مضاءة على الجانبين",
+      "الألوان": "بني جوزي مع بيج فاتح",
+      "يناسب": "الديوانيات الواسعة"
+    }
   },
   {
     "id": 120,
@@ -1453,11 +2157,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "wijar",
-    "description": "وجار ديوانية بخشب داكن لامع حول الشاشة، وألواح بشرائح طولية فيها خانات عرض مضاءة، وقاعدة بطول الجدار. يُفصَّل حسب طول الجدار وارتفاعه، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "وجار ديوانية بخشب داكن لامع يحيط بالشاشة، وبجانبه ألواح بشرائح طولية فاتحة تتخللها خانات مربعة مضاءة لعرض المجسمات. القاعدة الداكنة تمتد تحت الجدار كله. الشرائح الطولية تعطي الجدار ارتفاعاً، والخانات المتفرقة تكفي لقطع قليلة مختارة بدل الرفوف الكاملة.",
     "image": "https://atrazakw.shop/images/wijar/wijar-diwaniya-khashab-sharaeh.jpg",
     "images": [
       "https://atrazakw.shop/images/wijar/wijar-diwaniya-khashab-sharaeh.jpg"
-    ]
+    ],
+    "slug": "120-wjar-dywanyh-khshb-bshrayh-twlyh-wrfwf-mdah",
+    "specs": {
+      "التصميم": "خشب لامع وشرائح طولية",
+      "الشاشة": "وسط اللوح الداكن",
+      "العرض": "خانات مربعة مضاءة",
+      "الألوان": "بني داكن لامع مع بيج",
+      "يناسب": "ديوانية حديثة بجلسات أرضية"
+    }
   },
   {
     "id": 121,
@@ -1465,11 +2177,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بجدار فاتح وخطوط طولية سوداء على الجانب، مع طاولة تلفزيون معلقة بسطح أسود وأدراج بيج وإضاءة مخفية أسفلها. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة بسيط: جدار بلون بيج فاتح، وعلى طرفه ثلاثة خطوط سوداء طولية، وتحته طاولة تلفزيون معلقة بسطح أسود وأدراج بيج. الإضاءة المخفية أسفل الطاولة تُظهرها مرفوعة عن الأرض. يناسب الصالات الصغيرة لأنه يخلو من المكتبات والرفوف البارزة.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-alwah-fatiha-tawila-muallaqa.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-alwah-fatiha-tawila-muallaqa.jpg"
-    ]
+    ],
+    "slug": "121-dykwr-shashh-balwah-fathh-wtawlh-tlfzywn-malqh",
+    "specs": {
+      "الواجهة": "ألواح فاتحة بخطوط سوداء على الطرف",
+      "طاولة التلفزيون": "معلقة بأدراج وسطح أسود",
+      "الإضاءة": "مخفية أسفل الطاولة",
+      "الألوان": "بيج وأسود",
+      "يناسب": "الصالات الصغيرة والمتوسطة"
+    }
   },
   {
     "id": 122,
@@ -1477,11 +2197,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بألواح خشب فاتح وفواصل طولية، ومكتبة جانبية برفوف مضاءة، وطاولة تلفزيون معلقة بأدراج وإضاءة سفلية. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة بألواح خشبية فاتحة تقسمها خطوط داكنة طولية، ومكتبة ضيقة على الجانب بخمسة رفوف مضاءة، وطاولة تلفزيون معلقة بأدراج تمتد تحت الألواح والمكتبة معاً. على الطرف المقابل إضاءتان معلقتان من السقف توازنان المكتبة.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-khashab-fatih-maktaba-mudaa.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-khashab-fatih-maktaba-mudaa.jpg"
-    ]
+    ],
+    "slug": "122-dykwr-shashh-khshb-fath-bmktbh-janbyh-mdah",
+    "specs": {
+      "الواجهة": "ألواح خشب فاتح بفواصل داكنة",
+      "طاولة التلفزيون": "معلقة بأدراج على كامل العرض",
+      "الرفوف": "مكتبة جانبية واحدة مضاءة",
+      "الإضاءة": "داخل الرفوف وأسفل الطاولة",
+      "يناسب": "صالة الجلوس"
+    }
   },
   {
     "id": 123,
@@ -1489,11 +2217,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بألواح خشب داكن ولوح خلف الشاشة بإضاءة خلفية، وعمودين رفوف مضاءة على الجانبين، ومدفأة كهربائية داخل وحدة الأدراج السفلية. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة بجدار من ألواح خشبية داكنة، ولوح بعروق خشب بارز خلف مكان الشاشة تحيط به إضاءة. على الجانبين عمودا رفوف مضاءة، وتحتهما وحدة أدراج بطول الجدار تتوسطها مدفأة كهربائية بمظهر الجمر. الأفياش محددة في وسط اللوح لتختفي خلف الشاشة.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-khashab-midfaa.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-khashab-midfaa.jpg"
-    ]
+    ],
+    "slug": "123-dykwr-shashh-khshb-ma-mdfah-khrbayyh-wrfwf-mdah",
+    "specs": {
+      "الواجهة": "ألواح خشب داكن ولوح بارز خلف الشاشة",
+      "الوحدة السفلية": "أدراج تتوسطها مدفأة كهربائية",
+      "الرفوف": "عمودان مضاءان على الجانبين",
+      "الإضاءة": "خلف اللوح وداخل الرفوف وأسفل الوحدة",
+      "يناسب": "الصالات الواسعة"
+    }
   },
   {
     "id": 124,
@@ -1501,11 +2237,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بلوح رمادي خلف التلفزيون مع إضاءة خلفية، على جدار ألواح فاتحة بخطوط سوداء، ومكتبة سوداء مضاءة على الجانب وأدراج معلقة. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة بلوح رمادي خلف التلفزيون تخرج من أطرافه إضاءة دافئة، على جدار من ألواح فاتحة تقطعه خطوط سوداء أفقية وطولية. على اليسار مكتبة سوداء مضاءة للقطع الصغيرة، وأسفل الجدار أدراج معلقة فاتحة. الأفياش مجهزة داخل اللوح فلا تظهر الأسلاك.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-ramadi-idaa-khalfiya.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-ramadi-idaa-khalfiya.jpg"
-    ]
+    ],
+    "slug": "124-dykwr-shashh-rmady-badah-khlfyh-wmktbh-swda",
+    "specs": {
+      "الواجهة": "ألواح فاتحة بخطوط سوداء ولوح رمادي",
+      "طاولة التلفزيون": "أدراج معلقة فاتحة",
+      "الرفوف": "مكتبة سوداء على جانب واحد",
+      "الإضاءة": "خلف اللوح وداخل المكتبة",
+      "الألوان": "رمادي وبيج وأسود"
+    }
   },
   {
     "id": 125,
@@ -1513,11 +2257,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بتكسية حجر على الجانبين ووسط فاتح بإضاءة مخفية، مع رفوف معلقة مضاءة وطاولة تلفزيون معلقة بإضاءة سفلية. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة يجمع تكسية الحجر على الجانبين مع لوح فاتح أملس في الوسط خلف التلفزيون. الإضاءة الموجهة من السقف تُبرز خشونة الحجر، وعلى اليمين ثلاثة رفوف معلقة مضاءة، وتحت الشاشة وحدة أدراج معلقة بإضاءة سفلية.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-hajar-rufuf-muallaqa.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-hajar-rufuf-muallaqa.jpg"
-    ]
+    ],
+    "slug": "125-dykwr-shashh-bhjr-jdary-wrfwf-malqh-mdah",
+    "specs": {
+      "الواجهة": "تكسية حجر ولوح أملس",
+      "طاولة التلفزيون": "وحدة أدراج معلقة",
+      "الرفوف": "ثلاثة رفوف معلقة مضاءة",
+      "الإضاءة": "موجهة من السقف ومخفية حول اللوح",
+      "يناسب": "من يفضل ملمس الحجر الطبيعي"
+    }
   },
   {
     "id": 126,
@@ -1525,11 +2277,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بألواح فاتحة لامعة خلف التلفزيون وشرائح خشبية طولية على الجانبين بإضاءة مخفية، وطاولة تلفزيون معلقة بيضاء. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة بألواح فاتحة لامعة خلف التلفزيون، وشرائح خشبية طولية على الطرفين تخرج من خلفها إضاءة مخفية. تحت الشاشة وحدة بيضاء معلقة طويلة بلا مقابض ظاهرة. الشرائح الخشبية تكسر لمعان الألواح وتعطي الصالة دفئاً.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-sharaeh-khashab-idaa-makhfiya.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-sharaeh-khashab-idaa-makhfiya.jpg"
-    ]
+    ],
+    "slug": "126-dykwr-shashh-bshrayh-khshbyh-wadah-mkhfyh",
+    "specs": {
+      "الواجهة": "ألواح لامعة فاتحة وشرائح خشب",
+      "طاولة التلفزيون": "وحدة بيضاء معلقة بلا مقابض ظاهرة",
+      "الإضاءة": "مخفية خلف الشرائح وأسفل الوحدة",
+      "الألوان": "أبيض وبيج مع خشب",
+      "يناسب": "الصالات المفتوحة"
+    }
   },
   {
     "id": 127,
@@ -1537,11 +2297,19 @@
     "price": "45",
     "priceUnit": "للمتر",
     "category": "screen",
-    "description": "ديكور شاشة بإطار خشبي حول التلفزيون ورفوف معلقة مضاءة على الجانبين، وخزائن عرض جانبية، ووحدة أدراج منخفضة بطول الجدار. يُفصَّل حسب مقاس الجدار وحجم الشاشة، والسعر 45 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "ديكور شاشة بإطار خشبي عريض يحيط بالتلفزيون على جدار فاتح، ورفوف قصيرة معلقة على الجانبين، وخزانتا عرض بخانات مضاءة عند الأطراف. وحدة الأدراج المنخفضة تمتد على كامل الجدار، فتكفي للأجهزة والتخزين معاً.",
     "image": "https://atrazakw.shop/images/screen-decor/dikor-shasha-itar-khashab-rufuf.jpg",
     "images": [
       "https://atrazakw.shop/images/screen-decor/dikor-shasha-itar-khashab-rufuf.jpg"
-    ]
+    ],
+    "slug": "127-dykwr-shashh-batar-khshb-wrfwf-janbyh-mdah",
+    "specs": {
+      "الواجهة": "إطار خشب حول الشاشة",
+      "الوحدة السفلية": "أدراج منخفضة بطول الجدار",
+      "الرفوف": "معلقة مع خزائن عرض جانبية",
+      "الإضاءة": "داخل الخزائن وتحت الرفوف",
+      "يناسب": "الجدران الطويلة"
+    }
   },
   {
     "id": 128,
@@ -1549,11 +2317,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد ديوانية رمادي بنقشة حفر دائرية كبيرة في الوسط بلوني الكريمي والبرونزي، أمام جلسات أرضية ووجار. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "نقشة دائرية كبيرة بالكريمي والبرونزي في وسط سجاد رمادي مائل للأزرق، أمام وجار رخامي داكن برفوف دلال مضاءة. المساند بقماش مخطط وتكايات بالنقشة نفسها. قطر الدائرة كبير فتظهر كاملة من كل الجلسات.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-diwaniya-ramadi-naqsha-dairiya.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-diwaniya-ramadi-naqsha-dairiya.jpg"
-    ]
+    ],
+    "slug": "128-sjad-dywanyh-rmady-bnqshh-dayryh-kbyrh",
+    "specs": {
+      "لون الأرضية": "رمادي مائل للأزرق",
+      "ألوان النقشة": "كريمي وبرونزي",
+      "نوع النقشة": "دائرية كبيرة",
+      "يناسب": "ديوانية واسعة أمام وجار"
+    }
   },
   {
     "id": 129,
@@ -1561,13 +2336,20 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد ديوانية بيج بإطار حفر هندسي رمادي يمتد أمام الجلسات الأرضية على طول الجدران. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "إطار من أشكال هندسية متصلة تشبه خلايا النحل باللون الرمادي الداكن، يسير أمام الجلسات على طول الجدران ويترك وسط الديوانية سادة. الأرضية بيج والمساند بقماش كتاني قريب من لونها، والتكايات على قواعد خشبية.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-diwaniya-itar-handasi-ramadi.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-diwaniya-itar-handasi-ramadi.jpg",
       "https://atrazakw.shop/images/naqshat/sijad-diwaniya-itar-handasi-ramadi-2.jpg",
       "https://atrazakw.shop/images/naqshat/sijad-diwaniya-itar-handasi-ramadi-3.jpg"
-    ]
+    ],
+    "slug": "129-sjad-dywanyh-byj-batar-hndsy-rmady",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "رمادي داكن",
+      "نوع النقشة": "إطار هندسي أمام الجلسات",
+      "يناسب": "من يريد وسط الديوانية خالياً"
+    }
   },
   {
     "id": 130,
@@ -1575,11 +2357,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر فاتح بإطار بني متدرج بخطوط متداخلة على الأطراف، تحت طاولة المجلس. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "سجاد فاتح تحيط به خطوط بنية متدرجة تتداخل عند الزوايا كالسلالم، تحت طاولة خشبية طويلة في مجلس. درجات البني مأخوذة من خشب الطاولة والمقاعد، والحافة الخارجية مقصوصة مع شكل النقشة.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-itar-mutadarrij-bunni.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-itar-mutadarrij-bunni.jpg"
-    ]
+    ],
+    "slug": "130-sjad-hfr-batar-mtdrj-bny",
+    "specs": {
+      "لون الأرضية": "كريمي",
+      "ألوان النقشة": "درجات البني",
+      "نوع النقشة": "إطار متدرج بخطوط متداخلة",
+      "يناسب": "المجالس بأثاث خشبي"
+    }
   },
   {
     "id": 131,
@@ -1587,11 +2376,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر كريمي بخطوط دوائر متداخلة وأغصان بورود حمراء وأوراق خضراء. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "دوائر كبيرة متداخلة بخطوط بيج تغطي أرضية كريمية كاملة، ومن بينها أغصان بأوراق خضراء وورود عنابية ووردية بلمسة زرقاء. النقشة موزعة على السجادة كلها وليست في وسط واحد، فلا تختفي إذا وُضعت عليها طاولة.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-dawair-mutadakhila-wurud.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-dawair-mutadakhila-wurud.jpg"
-    ]
+    ],
+    "slug": "131-sjad-hfr-bnqshh-dwayr-mtdakhlh-wwrwd",
+    "specs": {
+      "لون الأرضية": "كريمي",
+      "ألوان النقشة": "بيج وأخضر وعنابي ووردي",
+      "نوع النقشة": "دوائر متداخلة وأغصان ورد",
+      "يناسب": "الصالات وغرف الجلوس"
+    }
   },
   {
     "id": 132,
@@ -1599,11 +2395,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر بيج بزخرفة أغصان خضراء بإطار أسود تمتد على طرف السجادة وزاويتها. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "زخرفة أوراق ملتفة بالأخضر الزيتوني على خلفية سوداء، تبدأ من زاوية السجادة وتصعد على أحد جوانبها بحافة مفرّغة تُظهر الرخام بينها. بقية الأطراف بخط أسود رفيع، والوسط بيج سادة.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-aghsan-khadra-sawda.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-aghsan-khadra-sawda.jpg"
-    ]
+    ],
+    "slug": "132-sjad-hfr-bzkhrfh-aghsan-khdra-wswda-ala-altrf",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "أخضر زيتوني وأسود",
+      "نوع النقشة": "أوراق ملتفة على طرف واحد",
+      "يناسب": "الصالات ذات الأرضية الرخامية"
+    }
   },
   {
     "id": 133,
@@ -1611,11 +2414,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر رمادي فاتح بزخارف رمادية داكنة على الزوايا والأطراف، وإطار داخلي بخط داكن. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "سجاد رمادي فاتح تلتف على جانبيه زخرفة أوراق برمادي داكن، وتكبر عند الزاويتين المتقابلتين. خط داكن يصل بين الزخرفتين ويحدد الوسط. درجتان من لون واحد تجعله سهل التنسيق مع كنب بأي لون هادئ.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-ramadi-zakharif-atraf.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-ramadi-zakharif-atraf.jpg"
-    ]
+    ],
+    "slug": "133-sjad-hfr-rmady-bzkharf-ala-alatraf",
+    "specs": {
+      "لون الأرضية": "رمادي فاتح",
+      "ألوان النقشة": "رمادي داكن",
+      "نوع النقشة": "أوراق ملتفة على الجانبين والزوايا",
+      "يناسب": "الصالات بألوان محايدة"
+    }
   },
   {
     "id": 134,
@@ -1623,11 +2433,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر كريمي بحواف مشكّلة بإطار كحلي، وإطارات داخلية بالبرتقالي والبيج. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "قطعة طويلة حافتها الكحلية مشكّلة بانحناءات في المنتصف وعند الطرفين، وداخلها إطار برتقالي قرميدي محدد بالبيج، والوسط كريمي سادة. فُرشت في مجلس بكنب أبيض على أرضية رخامية.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-itar-kuhli-burtuqali.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-itar-kuhli-burtuqali.jpg"
-    ]
+    ],
+    "slug": "134-sjad-hfr-batar-khly-wbrtqaly",
+    "specs": {
+      "لون الأرضية": "كريمي",
+      "ألوان النقشة": "كحلي وقرميدي وبيج",
+      "نوع النقشة": "إطار مشكّل متعدد الألوان",
+      "يناسب": "المجالس الطويلة بكنب أبيض"
+    }
   },
   {
     "id": 135,
@@ -1635,11 +2452,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر بيج بنقشة أرابيسك بنية كبيرة تخرج عن حدود السجادة بشكل مفرّغ. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "سجاد بيج ينتهي طرفه بزخرفة أرابيسك كثيفة مقصوصة على شكلها، خطوطها بيج على خلفية بنية مع نقاط سوداء. الطرف المفرّغ هو مركز الشكل، لذلك يوضع باتجاه مدخل المجلس أو وسطه ليكون ظاهراً.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-arabesk-bunni-kabir.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-arabesk-bunni-kabir.jpg"
-    ]
+    ],
+    "slug": "135-sjad-hfr-bnqshh-arabysk-bnyh-kbyrh",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "بني وأسود",
+      "نوع النقشة": "أرابيسك مفرّغ عند الطرف",
+      "يناسب": "المجالس والصالات الواسعة"
+    }
   },
   {
     "id": 136,
@@ -1647,11 +2471,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر رمادي فاتح بأغصان خضراء محفورة على طرف السجادة بشكل مفرّغ. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "أغصان خضراء ملتفة محفورة على طرف سجاد رمادي فاتح، تبدأ بدائرة كبيرة عند الزاوية ثم تصغر كلما صعدت، والحافة مقصوصة حول الأوراق. خط أخضر رفيع يكمل الإطار من الجهات الأخرى.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-aghsan-khadra-taraf.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-aghsan-khadra-taraf.jpg"
-    ]
+    ],
+    "slug": "136-sjad-hfr-rmady-baghsan-khdra-ala-altrf",
+    "specs": {
+      "لون الأرضية": "رمادي فاتح",
+      "ألوان النقشة": "أخضر",
+      "نوع النقشة": "أغصان مفرّغة على الطرف",
+      "يناسب": "الصالات وغرف الجلوس"
+    }
   },
   {
     "id": 137,
@@ -1659,11 +2490,18 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر بيج بإطار مفتاح يوناني باللون البرتقالي على الزوايا، في صالة جلوس. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "سجاد بيج لصالة كبيرة بكنب أبيض، زواياه على شكل مفتاح يوناني بلون قرميدي، مفرّغة بحيث يظهر الرخام داخل المربعات. لون الإطار من لون الكراسي الجانبية والمخدات. الوسط سادة ويتسع لطاولة كبيرة.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-muftah-yunani-burtuqali.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-muftah-yunani-burtuqali.jpg"
-    ]
+    ],
+    "slug": "137-sjad-hfr-batar-mftah-ywnany-brtqaly",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "برتقالي قرميدي",
+      "نوع النقشة": "مفتاح يوناني مفرّغ في الزوايا",
+      "يناسب": "الصالات بكنب أبيض أو بيج"
+    }
   },
   {
     "id": 138,
@@ -1671,29 +2509,42 @@
     "price": "15",
     "priceUnit": "للمتر",
     "category": "naqshat",
-    "description": "سجاد حفر بيج بزخارف بنية مفرّغة على الزوايا، تحت طاولة وسط في مجلس. يُفصَّل حسب مقاس المكان واللون المطلوب، والسعر 15 د.ك للمتر ويتأكد السعر النهائي بعد أخذ المقاس، مع التوصيل والتركيب داخل الكويت.",
+    "description": "زخارف بنية ملتفة بحدود مزدوجة عند زاويتين متقابلتين من سجاد بيج، مقصوصة على شكلها فيظهر الرخام من بينها. توضع تحت طاولة وسط زجاجية، فتبقى الزخرفة ظاهرة خارجها وأمام الكنب.",
     "image": "https://atrazakw.shop/images/naqshat/sijad-hafr-zakharif-bunniya-zawaya.jpg",
     "images": [
       "https://atrazakw.shop/images/naqshat/sijad-hafr-zakharif-bunniya-zawaya.jpg"
-    ]
+    ],
+    "slug": "138-sjad-hfr-bzkharf-bnyh-ala-alzwaya",
+    "specs": {
+      "لون الأرضية": "بيج",
+      "ألوان النقشة": "بني",
+      "نوع النقشة": "زوايا مفرّغة",
+      "يناسب": "الصالات بطاولة وسط"
+    }
   },
   {
     "id": 139,
-    "name": "سجاد تركي تفصيل ديوانيات",
+    "name": "تفصيل ديوانيات بسجاد تركي منقوش وجلسات أرضية",
     "price": "5",
     "category": "diwaniya",
-    "description": "تفصيل ديوانيات اثاث مساند باجمل الاسعار تركيب وتفصيل جميع انواع سجاد التركي المضغوط",
-    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487369394_0_qj6b6.jpg",
+    "description": "تفصيل ديوانيات بسجاد تركي وجلسات أرضية. العمل الأول سجاد فاتح تتوسطه قطعة كبيرة بزخارف هندسية متشابكة باللون الكحلي والبني، ومعه أعمال بنقشات وسطية على أرضيات رمادية وبيج، وأخرى بقواعد خشبية تحت الجلسات. إحدى الصور للوحة ألوان السجاد المتوفرة بين العاجي والبيج والرمادي الداكن.",
+    "image": "https://atrazakw.shop/images/product_1796487369394_0_qj6b6.jpg",
     "images": [
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487369394_0_qj6b6.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487372128_1_e1zqf.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487373883_2_dxc3r.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487375543_3_5eejz.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487377399_4_vkthg.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487379646_5_nwhlv.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487381563_6_ekagt.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487383229_7_o4fp3.jpg",
-      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1796487385113_8_gnqt0.jpg"
-    ]
+      "https://atrazakw.shop/images/product_1796487369394_0_qj6b6.jpg",
+      "https://atrazakw.shop/images/product_1796487372128_1_e1zqf.jpg",
+      "https://atrazakw.shop/images/product_1796487373883_2_dxc3r.jpg",
+      "https://atrazakw.shop/images/product_1796487375543_3_5eejz.jpg",
+      "https://atrazakw.shop/images/product_1796487377399_4_vkthg.jpg",
+      "https://atrazakw.shop/images/product_1796487379646_5_nwhlv.jpg",
+      "https://atrazakw.shop/images/product_1796487381563_6_ekagt.jpg",
+      "https://atrazakw.shop/images/product_1796487383229_7_o4fp3.jpg"
+    ],
+    "slug": "139-sjad-trky-tfsyl-dywanyat",
+    "specs": {
+      "يشمل": "سجاد تركي وتفصيل جلسات ومساند",
+      "ألوان السجاد في العينة": "عاجي وبيج وذهبي ورمادي وبني",
+      "النقشات": "هندسية كبيرة أو وسطية",
+      "التركيب": "من الجدار إلى الجدار"
+    }
   }
 ]

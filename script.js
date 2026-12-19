@@ -1,7 +1,7 @@
 // ========== Configuration ==========
 const WHATSAPP_NUMBER = '96566462190';
 const CALL_NUMBER = '+96566462190';
-const DEFAULT_IMAGE = 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400';
+const DEFAULT_IMAGE = '/images/brand/logo.png';
 const STORAGE_KEY = 'ta_products';
 const API_BASE = 'https://altraaz-api.altraaz.workers.dev';
 
@@ -60,40 +60,8 @@ const CATEGORY_BG = {
   sitar: 'linear-gradient(135deg, #483D8B 0%, #6A5ACD 100%)'
 };
 
-const FALLBACK_PRODUCTS = [
-  {
-    id: 1,
-    name: 'سجاد تركي فاخر - أحمر',
-    description: 'سجاد تركي 100% صوف، نسيج يدوي، مقاس 3x4 متر',
-    price: '205 د.ك',
-    category: 'sajad',
-    image: 'https://images.unsplash.com/photo-1600166898405-da9535204843?w=400'
-  },
-  {
-    id: 2,
-    name: 'مجلس عربي كلاسيكي',
-    description: 'مجلس عربي فاخر بألوان بيج وذهبي، يتسع لـ 12 شخص',
-    price: '393 د.ك',
-    category: 'majlis',
-    image: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400'
-  },
-  {
-    id: 3,
-    name: 'كنبة جلد إيطالي',
-    description: 'كنبة 3 مقاعد جلد طبيعي، تصميم إيطالي عصري',
-    price: '262 د.ك',
-    category: 'kanab',
-    image: 'https://images.unsplash.com/photo-1550226891-ef816aed4a98?w=400'
-  },
-  {
-    id: 4,
-    name: 'ستائر مخمل فاخرة',
-    description: 'ستائر مخمل ثقيلة مع بطانة عازلة للضوء',
-    price: '98 د.ك',
-    category: 'sitar',
-    image: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=400'
-  }
-];
+// لا منتجات وهمية: إن تعذر تحميل القائمة تظهر فارغة، ولا يُسمح للوحة الإدارة بالنشر فوقها
+const FALLBACK_PRODUCTS = [];
 
 let currentImages = [];
 let editingId = null;
@@ -280,6 +248,14 @@ function injectCategorySchema(cat, products, pageUrl) {
   document.head.appendChild(script);
 }
 
+// نسخ WebP الأصغر (scripts/optimize-images.js). إن لم تُولَّد بعد لصورة جديدة يعود المتصفح للأصل
+function imageSrcset(url) {
+  const m = String(url).match(/^(?:https:\/\/atrazakw\.shop|https:\/\/raw\.githubusercontent\.com\/altraaz\/altraaz\.github\.io\/main)\/images\/(.+)\.[a-z]+$/i);
+  if (!m) return '';
+  const base = '/images/opt/' + m[1].replace(/\//g, '__');
+  return ` srcset="${base}-400.webp 400w, ${base}-640.webp 640w" sizes="(max-width: 600px) calc(100vw - 32px), 300px"`;
+}
+
 // ========== Product Card ==========
 function productCard(p) {
   const imgs = (p.images && p.images.length > 0) ? p.images : [p.image || DEFAULT_IMAGE];
@@ -287,7 +263,7 @@ function productCard(p) {
   const altBase = `${escapeHtml(p.name)} - ${CATEGORY_LABELS[p.category] || ''} الكويت`;
 
   const slides = imgs.map((url, i) => `
-    <img src="${url}" alt="${altBase}${hasMultiple ? ' - صورة ' + (i + 1) : ''}" class="gallery-img" loading="lazy" onerror="this.src='${DEFAULT_IMAGE}'">
+    <img src="${url}"${imageSrcset(url)} alt="${altBase}${hasMultiple ? ' - صورة ' + (i + 1) : ''}" class="gallery-img" loading="lazy" decoding="async" onerror="if(this.srcset){this.removeAttribute('srcset')}else{this.onerror=null;this.src='${DEFAULT_IMAGE}'}">
   `).join('');
 
   const dots = hasMultiple ? `
@@ -312,7 +288,7 @@ function productCard(p) {
         <h3 class="product-name">${escapeHtml(p.name)}</h3>
         <p class="product-desc">${escapeHtml(p.description || '')}</p>
         <div class="product-footer">
-          <span class="product-price">${escapeHtml(p.price)}</span>
+          <span class="product-price">${escapeHtml(/^[\d.]+$/.test(String(p.price).trim()) ? p.price + ' د.ك' : p.price)}</span>
           <a href="${whatsappLink('مرحباً الطراز الأصيل، أريد الاستفسار عن: ' + p.name)}"
              target="_blank" rel="noopener" class="whatsapp-btn">
             📱 واتساب
@@ -416,6 +392,7 @@ async function addProduct(e) {
     if (imageUrls.length === 0) imageUrls = [DEFAULT_IMAGE];
 
     let products = getProducts();
+    if (products.length === 0) throw new Error('لم تُحمَّل قائمة المنتجات، حدّث الصفحة وأعد المحاولة');
 
     if (editingId !== null) {
       const idx = products.findIndex(p => p.id === editingId);

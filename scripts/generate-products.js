@@ -24,20 +24,21 @@ const {
   categoryInfo, isIndexableCategory, categoryHref, defaultPriceUnit
 } = require('./site-config.js');
 const { loadPublishedPosts, todayKuwait } = require('./blog.js');
+const { FONT_PRELOADS, LOGOS, siteImage, imgTag } = require('./html-parts.js');
 
 const ROOT = path.join(__dirname, '..');
 const PRODUCTS_JSON = path.join(ROOT, 'products.json');
 const OUTPUT_DIR = path.join(ROOT, 'product');
 const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
 const INDEX_PATH = path.join(ROOT, 'index.html');
-const DEFAULT_IMAGE = 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400';
+const SLUGS_PATH = path.join(ROOT, 'product-slugs.json');
+const DEFAULT_IMAGE = `${SITE_URL}/images/brand/logo.png`;
 const BRAND = 'الطراز الأصيل';
 
 // صفحات ثابتة تدخل خريطة الموقع (مقالات السجاد التركي والستائر مستبعدة لأنها خارج تركيز الموقع)
 const STATIC_SITEMAP_PAGES = [
   'about.html',
   'delivery-payment.html',
-  'reviews.html',
   'blog/asaar-al-majalis-al-arabiya-fi-al-kuwait.html',
   'blog/al-farq-bayn-isfanj-al-baghli-wal-isfanj-al-aadi.html'
 ];
@@ -76,11 +77,27 @@ function productUrl(p) {
 }
 
 function productImages(p) {
-  return (p.images && p.images.length > 0) ? p.images : [p.image || DEFAULT_IMAGE];
+  return ((p.images && p.images.length > 0) ? p.images : [p.image || DEFAULT_IMAGE]).map(siteImage);
 }
 
 function isIndexableProduct(p) {
-  return isIndexableCategory(p.category) && !p.noindex;
+  return isIndexableCategory(p.category) && !p.noindex && !p.canonicalOf;
+}
+
+// وصف جوجل: جمل كاملة ضمن الحد، بلا قص في وسط كلمة
+function metaDescription(text, max = 155) {
+  const t = String(text).replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max + 1);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('، '));
+  if (end > 90) return cut.slice(0, end) + '.';
+  return cut.slice(0, cut.lastIndexOf(' ')) + '…';
+}
+
+// أدلة منشورة تخص القسم (المجدولة لا تظهر قبل موعدها)
+function guidesFor(cat, posts, limit) {
+  return posts.filter(p => p.category === cat).slice(0, limit)
+    .map(p => `<li><a href="/blog/${p.slug}.html">${escapeHtml(p.title)}</a></li>`).join('\n        ');
 }
 
 function jsonLd(data) {
@@ -100,7 +117,8 @@ ${robots ? `  <meta name="robots" content="${robots}">\n` : ''}  <link rel="cano
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="${canonical}">
-${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ''}  <link rel="stylesheet" href="/style.css">
+${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ''}${FONT_PRELOADS}
+  <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -114,8 +132,7 @@ function navHtml(activeCat) {
   return `<header class="header">
     <div class="header-inner">
       <a href="/" class="logo">
-        <img src="/images/brand/logo.png" alt="${BRAND} - أوجارات وديوانيات في الكويت" class="logo-img logo-img-full">
-        <img src="/images/brand/logo-mobile.png" alt="${BRAND}" class="logo-img logo-img-mobile">
+        ${LOGOS}
       </a>
       <nav class="nav-links">
         <a href="/">الرئيسية</a>
@@ -149,10 +166,17 @@ function footerHtml() {
   </footer>`;
 }
 
+const SIZES = {
+  detail: '(max-width: 768px) calc(100vw - 64px), 560px',
+  card: '(max-width: 600px) calc(100vw - 32px), 300px',
+  thumb: '(max-width: 1200px) 50vw, 580px'
+};
+
+// الصورة الأولى في صفحة المنتج هي عنصر LCP: تُحمَّل فوراً بأولوية عالية، والباقي عند الحاجة
 function renderGallery(imgs, altBase, eagerFirst) {
   const hasMultiple = imgs.length > 1;
   const slides = imgs.map((url, i) => `
-        <img src="${url}" alt="${altBase}${hasMultiple ? ' - صورة ' + (i + 1) : ''}" class="gallery-img" width="800" height="800"${(i === 0 && eagerFirst) ? '' : ' loading="lazy"'} onerror="this.src='${DEFAULT_IMAGE}'">`).join('');
+        ${imgTag({ url, alt: `${altBase}${hasMultiple ? ' - صورة ' + (i + 1) : ''}`, cls: 'gallery-img', sizes: eagerFirst ? SIZES.detail : SIZES.card, priority: i === 0 && eagerFirst })}`).join('');
   const dots = hasMultiple ? `
       <div class="gallery-dots">
         ${imgs.map((_, i) => `<span class="gallery-dot${i === 0 ? ' active' : ''}"></span>`).join('')}
@@ -165,12 +189,12 @@ function renderGallery(imgs, altBase, eagerFirst) {
       </div>${dots}${counter}${arrows}`;
 }
 
-function thumbCard(p) {
+function thumbCard(p, eager) {
   const img = productImages(p)[0];
   return `
       <a href="/product/${p.slug}.html" class="thumb-card">
         <div class="thumb-img-wrap">
-          <img src="${img}" alt="${escapeHtml(p.name)}" loading="lazy" width="300" height="225" onerror="this.src='${DEFAULT_IMAGE}'">
+          ${imgTag({ url: img, alt: escapeHtml(p.name), sizes: SIZES.thumb, lazy: eager !== true })}
         </div>
         <div class="thumb-title">${escapeHtml(p.name)}</div>
       </a>`;
@@ -201,16 +225,21 @@ const ORDER_STEPS = [
 ];
 
 // ---------------------------------------------------------------- صفحة المنتج
-function renderProductPage(product, allProducts) {
+function renderProductPage(product, allProducts, posts) {
   const imgs = productImages(product);
   const info = categoryInfo(product.category);
   const indexable = isIndexableProduct(product);
   const catHref = categoryHref(product.category);
-  const title = `${product.name} | ${info.label} الكويت - ${BRAND}`;
+  const titleFull = `${product.name} | ${info.titleSuffix || `${info.label} الكويت`}`;
+  const title = titleFull.length <= 48 ? `${titleFull} - ${BRAND}` : titleFull;
   const description = product.description
-    ? product.description.replace(/\s*\n+\s*/g, ' - ').slice(0, 155)
+    ? metaDescription(product.description)
     : `${product.name} من ${BRAND} في الكويت. اطلب عبر واتساب.`;
   const url = productUrl(product);
+  // العمل نفسه منشور مرتين: الرابط الأساسي للنسخة الأكمل حتى لا يتنافس الرابطان
+  const main = product.canonicalOf && allProducts.find(p => p.id === product.canonicalOf);
+  const canonical = main ? productUrl(main) : url;
+  const specs = Object.entries(product.specs || {});
 
   const breadcrumb = {
     '@context': 'https://schema.org',
@@ -229,6 +258,8 @@ function renderProductPage(product, allProducts) {
     image: imgs,
     sku: `ALTRAAZ-${product.id}`,
     brand: { '@type': 'Brand', name: BRAND },
+    category: info.label,
+    ...(specs.length ? { additionalProperty: specs.map(([name, value]) => ({ '@type': 'PropertyValue', name, value })) } : {}),
     offers: {
       '@type': 'Offer',
       url,
@@ -269,22 +300,25 @@ function renderProductPage(product, allProducts) {
   }
 
   const related = allProducts
-    .filter(p => p.category === product.category && p.id !== product.id)
-    .slice(0, 4);
-  const relatedHtml = related.length ? `
+    .filter(p => p.category === product.category && p.id !== product.id && !p.canonicalOf);
+  // أعمال مختلفة لكل منتج (التالية له في القسم) بدل تكرار أول أربعة في كل الصفحات
+  const at = related.findIndex(p => p.id > product.id);
+  const relatedItems = at < 0 ? related.slice(0, 4) : [...related.slice(at), ...related.slice(0, at)].slice(0, 4);
+  const guides = guidesFor(product.category, posts, 2);
+  const relatedHtml = relatedItems.length ? `
     <section class="home-section related-products">
       <div class="section-header">
         <h2>أعمال مشابهة</h2>
         <a href="${catHref}" class="section-more">عرض الكل ←</a>
       </div>
-      <div class="cat-preview-grid">${related.map(thumbCard).join('')}
+      <div class="cat-preview-grid">${relatedItems.map(p => thumbCard(p)).join('')}
       </div>
     </section>` : '';
 
   return `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-${headCommon({ title, description, canonical: url, ogType: 'product', ogImage: imgs[0], robots: indexable ? null : 'noindex, follow' })}
+${headCommon({ title, description, canonical, ogType: 'product', ogImage: imgs[0], robots: indexable || main ? null : 'noindex, follow' })}
   ${jsonLd([breadcrumb, productSchema])}
 </head>
 <body>
@@ -307,12 +341,21 @@ ${headCommon({ title, description, canonical: url, ogType: 'product', ogImage: i
         <span class="product-category">${info.icon} ${info.label}</span>
         <h1 class="product-name product-name-detail">${escapeHtml(product.name)}</h1>
         <p class="product-desc product-desc-detail">${escapeHtml(product.description || '').replace(/\n/g, '<br>')}</p>
+        <dl class="product-specs">
+          ${[...specs, ...(isIndexableCategory(product.category) ? [['التوصيل والتركيب', 'مجاني داخل الكويت']] : [])].map(([k, v]) => `<div><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('\n          ')}
+        </dl>
         <div class="product-footer product-footer-detail">
           <span class="product-price">${escapeHtml(displayPrice(product.price, product.priceUnit))}</span>
           <a href="${whatsappLink('مرحباً الطراز الأصيل، أريد الاستفسار عن: ' + product.name)}" target="_blank" rel="noopener" class="whatsapp-btn">📱 اطلب عبر واتساب</a>
         </div>
       </div>
-    </div>
+    </div>${guides ? `
+    <section class="landing-text product-guides">
+      <h2>قبل أن تطلب</h2>
+      <ul>
+        ${guides}
+      </ul>
+    </section>` : ''}
 ${relatedHtml}
   </main>
 
@@ -328,7 +371,7 @@ ${relatedHtml}
 }
 
 // ---------------------------------------------------------------- صفحة القسم
-function renderCategoryLanding(cat, products) {
+function renderCategoryLanding(cat, products, posts) {
   const c = FOCUS_CATEGORIES[cat];
   const url = `${SITE_URL}/${c.path}`;
   const hasProducts = products.length > 0;
@@ -360,6 +403,10 @@ function renderCategoryLanding(cat, products) {
     ? `<div class="products-grid">${products.map(productCard).join('')}
     </div>`
     : `<p class="landing-empty">صور أعمال هذا القسم تُضاف قريباً. أرسل لنا مقاس المكان عبر <a href="${whatsappLink('مرحباً الطراز الأصيل، أريد الاستفسار عن ' + c.label)}" target="_blank" rel="noopener">واتساب</a> ونرسل لك نماذج من أعمالنا.</p>`;
+
+  const guides = guidesFor(cat, posts, 4);
+  const faqHtml = (c.faq || []).map(([q, a]) => `<h3>${q}</h3>
+      <p>${a}</p>`).join('\n      ');
 
   return `<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -403,7 +450,19 @@ ${headCommon({ title: c.title, description: c.description, canonical: url, ogTyp
         ${ORDER_STEPS.map(s => `<li>${s}</li>`).join('\n        ')}
       </ol>
       <p><a href="${whatsappLink('مرحباً الطراز الأصيل، أريد الاستفسار عن ' + c.label)}" target="_blank" rel="noopener" class="whatsapp-btn">📱 اطلب عبر واتساب</a></p>
-    </div>
+    </div>${faqHtml ? `
+
+    <div class="landing-text landing-faq">
+      <h2>أسئلة شائعة عن ${c.label}</h2>
+      ${faqHtml}
+    </div>` : ''}${guides ? `
+
+    <div class="landing-text">
+      <h2>أدلة تساعدك قبل الطلب</h2>
+      <ul>
+        ${guides}
+      </ul>
+    </div>` : ''}
 
     <div class="landing-related">
       <h2>أقسام ذات صلة</h2>
@@ -426,10 +485,10 @@ ${headCommon({ title: c.title, description: c.description, canonical: url, ogTyp
 
 // ---------------------------------------------------------------- الصفحة الرئيسية
 function renderHomeSections(byCat) {
-  return Object.entries(FOCUS_CATEGORIES).map(([cat, c]) => {
+  return Object.entries(FOCUS_CATEGORIES).map(([cat, c], i) => {
     const items = byCat[cat];
     const body = items.length
-      ? `<div class="cat-preview-grid">${items.slice(-4).reverse().map(thumbCard).join('')}
+      ? `<div class="cat-preview-grid">${items.slice(-4).reverse().map(p => thumbCard(p, i === 0)).join('')}
         </div>`
       : `<p class="landing-empty">${escapeHtml(c.description)}</p>`;
     return `
@@ -487,7 +546,10 @@ function buildSitemap(indexableProducts, indexableCats, changed) {
     const loc = `${SITE_URL}/${FOCUS_CATEGORIES[cat].path}`;
     entries.push({ loc, lastmod: lastmodFor(loc, changed.cats.has(cat)) });
   });
-  indexableProducts.forEach(p => entries.push({ loc: productUrl(p) }));
+  indexableProducts.forEach(p => {
+    const loc = productUrl(p);
+    entries.push({ loc, lastmod: lastmodFor(loc, changed.products.has(p.id)), images: productImages(p) });
+  });
 
   // المدونة: الصفحة الرئيسية للمدونة + المقالات المنشورة بتاريخ نشرها
   const posts = loadPublishedPosts();
@@ -498,11 +560,11 @@ function buildSitemap(indexableProducts, indexableCats, changed) {
   STATIC_SITEMAP_PAGES.forEach(pg => entries.push({ loc: `${SITE_URL}/${pg}` }));
 
   const xml = entries.map(e => `  <url>
-    <loc>${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ''}
+    <loc>${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ''}${(e.images || []).map(u => `\n    <image:image><image:loc>${u}</image:loc></image:image>`).join('')}
   </url>`).join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${xml}
 </urlset>
 `;
@@ -518,29 +580,39 @@ function main() {
   const products = JSON.parse(fs.readFileSync(PRODUCTS_JSON, 'utf8'));
 
   // الرابط ثابت: إذا كان للمنتج slug محفوظ يبقى كما هو حتى لو تغيّر اسمه
-  products.forEach(p => { p.slug = p.slug || slugify(p.name, p.id); });
+  // (المحفوظ في product-slugs.json يكفي، فتعديل الاسم من لوحة الإدارة لا يغيّر الرابط المفهرس)
+  const savedSlugs = fs.existsSync(SLUGS_PATH) ? JSON.parse(fs.readFileSync(SLUGS_PATH, 'utf8')) : {};
+  products.forEach(p => { p.slug = p.slug || savedSlugs[p.id] || slugify(p.name, p.id); });
+  const posts = loadPublishedPosts();
   // المنتج المضاف من لوحة الإدارة بدون وحدة سعر يأخذ وحدة قسمه (مثلاً «للمتر الطولي» للسجاد)
   // حتى يطابق السعر المعروض السعر في البيانات المنظّمة
   products.forEach(p => { if (!p.priceUnit && defaultPriceUnit(p.category)) p.priceUnit = defaultPriceUnit(p.category); });
 
   // صفحات المنتجات
+  // lastmod للمنتج يتغير فقط عند تغيّر بياناته (الاسم، الوصف، السعر، الصور) لا عند تغيّر القالب
+  const dataOf = html => { const m = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/); return m ? m[1] : ''; };
+  const before = {};
+  if (fs.existsSync(OUTPUT_DIR)) fs.readdirSync(OUTPUT_DIR).forEach(f => { before[f] = dataOf(fs.readFileSync(path.join(OUTPUT_DIR, f), 'utf8')); });
+  const changedProducts = new Set();
   if (fs.existsSync(OUTPUT_DIR)) fs.rmSync(OUTPUT_DIR, { recursive: true, force: true });
   fs.mkdirSync(OUTPUT_DIR, { recursive: true });
   products.forEach(p => {
-    fs.writeFileSync(path.join(OUTPUT_DIR, `${p.slug}.html`), renderProductPage(p, products), 'utf8');
+    const html = renderProductPage(p, products, posts);
+    if (before[`${p.slug}.html`] !== dataOf(html)) changedProducts.add(p.id);
+    fs.writeFileSync(path.join(OUTPUT_DIR, `${p.slug}.html`), html, 'utf8');
   });
 
   // صفحات الأقسام المستهدفة
   const byCat = {};
   Object.keys(FOCUS_CATEGORIES).forEach(cat => {
-    byCat[cat] = products.filter(p => p.category === cat && !p.noindex);
+    byCat[cat] = products.filter(p => p.category === cat && !p.noindex && !p.canonicalOf);
   });
   const indexableCats = [];
   const changedCats = new Set();
   Object.keys(FOCUS_CATEGORIES).forEach(cat => {
     const dir = path.join(ROOT, FOCUS_CATEGORIES[cat].path);
     fs.mkdirSync(dir, { recursive: true });
-    if (writeIfChanged(path.join(dir, 'index.html'), renderCategoryLanding(cat, byCat[cat]))) changedCats.add(cat);
+    if (writeIfChanged(path.join(dir, 'index.html'), renderCategoryLanding(cat, byCat[cat], posts))) changedCats.add(cat);
     // قسم بلا أعمال يبقى noindex وخارج الخريطة حتى تُضاف صوره (تجنّباً للصفحات الفارغة)
     if (byCat[cat].length > 0) indexableCats.push(cat);
   });
@@ -548,11 +620,11 @@ function main() {
   const homeChanged = updateHomepage(byCat);
 
   const indexableProducts = products.filter(isIndexableProduct);
-  fs.writeFileSync(SITEMAP_PATH, buildSitemap(indexableProducts, indexableCats, { home: homeChanged, cats: changedCats }), 'utf8');
+  fs.writeFileSync(SITEMAP_PATH, buildSitemap(indexableProducts, indexableCats, { home: homeChanged, cats: changedCats, products: changedProducts }), 'utf8');
 
   const slugMap = {};
   products.forEach(p => { slugMap[p.id] = p.slug; });
-  fs.writeFileSync(path.join(ROOT, 'product-slugs.json'), JSON.stringify(slugMap, null, 2), 'utf8');
+  fs.writeFileSync(SLUGS_PATH, JSON.stringify(slugMap, null, 2), 'utf8');
 
   console.log(`✅ ${products.length} صفحة منتج (${indexableProducts.length} منها في جوجل)`);
   console.log(`✅ أقسام في خريطة الموقع: ${indexableCats.join(', ') || 'لا شيء'}`);

@@ -17,6 +17,8 @@ on:
       - 'scripts/blog.js'
       - 'scripts/generate-blog.js'
       - 'scripts/blog-posts/**'
+      - 'scripts/html-parts.js'
+      - 'scripts/optimize-images.js'
   workflow_dispatch:
 
 # صلاحية الكتابة مطلوبة حتى يستطيع الـ Action رفع الصفحات المولّدة
@@ -41,6 +43,12 @@ jobs:
         with:
           node-version: '20'
 
+      # نسخ WebP أصغر للصور الجديدة (سرعة الصفحة LCP)
+      - name: تجهيز الصور
+        run: |
+          npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.35.4
+          node scripts/optimize-images.js
+
       - name: نشر مقالات المدونة التي حان موعدها
         run: node scripts/generate-blog.js
 
@@ -52,7 +60,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add product/ blog/ sitemap.xml product-slugs.json index.html wijar/ screen-decor/ diwaniyat/ naqshat-hafr/ tables/
+          git add product/ blog/ sitemap.xml product-slugs.json index.html wijar/ screen-decor/ diwaniyat/ naqshat-hafr/ sajad/ tables/ images/opt/
 
           if git diff --cached --quiet; then
             echo "لا توجد تغييرات — لا حاجة لرفع شيء."

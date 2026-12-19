@@ -16,6 +16,7 @@ const fs = require('fs');
 const path = require('path');
 const { loadPublishedPosts, loadAllPosts, todayKuwait } = require('./blog.js');
 const { SITE_URL, FOCUS_CATEGORIES, categoryInfo } = require('./site-config.js');
+const { FONT_PRELOADS, LOGOS, siteImage, imgTag } = require('./html-parts.js');
 
 const ROOT = path.join(__dirname, '..');
 const BLOG_DIR = path.join(ROOT, 'blog');
@@ -42,7 +43,7 @@ function pickImage(products, cat) {
   const order = [cat, ...Object.keys(FOCUS_CATEGORIES).filter(c => c !== cat)];
   for (const c of order) {
     const p = products.find(x => x.category === c && !x.noindex && (x.image || (x.images && x.images[0])));
-    if (p) return { url: (p.images && p.images[0]) || p.image, alt: p.name };
+    if (p) return { url: siteImage((p.images && p.images[0]) || p.image), alt: p.name };
   }
   return null;
 }
@@ -92,7 +93,7 @@ function renderPost(post, published, products) {
 
   const figure = image ? `
     <figure class="article-figure">
-      <a href="${cat ? `/${cat.path}` : '/'}"><img src="${escapeHtml(image.url)}" alt="${escapeHtml(image.alt)}" loading="eager" style="width:100%;height:auto;border-radius:12px;"></a>
+      <a href="${cat ? `/${cat.path}` : '/'}">${imgTag({ url: image.url, alt: escapeHtml(image.alt), cls: 'article-img', sizes: '(max-width: 768px) calc(100vw - 32px), 800px', priority: true })}</a>
       <figcaption style="font-size:0.85rem;opacity:0.75;margin-top:0.4rem;">من أعمالنا المنفذة: ${escapeHtml(image.alt)}</figcaption>
     </figure>` : '';
 
@@ -120,6 +121,7 @@ ${related.map(r => `        <li><a href="${r.slug}.html">${escapeHtml(r.title)}<
   <meta property="og:image" content="${escapeHtml(image.url)}">` : ''}
   <meta property="article:published_time" content="${post.publishDate}T06:00:00+03:00">
   <title>${escapeHtml(post.seoTitle)}</title>
+${FONT_PRELOADS}
   <link rel="stylesheet" href="../style.css">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -134,8 +136,7 @@ ${JSON.stringify(schema, null, 2)}
   <header class="header">
     <div class="header-inner">
       <a href="../index.html" class="logo">
-        <img src="../images/brand/logo.png" alt="الطراز الأصيل - مفروشات فاخرة في الكويت" class="logo-img logo-img-full">
-        <img src="../images/brand/logo-mobile.png" alt="الطراز الأصيل" class="logo-img logo-img-mobile">
+        ${LOGOS}
       </a>
       <nav class="nav-links">
         <a href="/">الرئيسية</a>
