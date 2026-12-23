@@ -2411,5 +2411,30 @@
       "النقشات": "هندسية كبيرة أو وسطية"
     },
     "priceUnit": "للمتر"
+  },
+  {
+    "id": 140,
+    "name": "سجاد قص",
+    "price": "7",
+    "category": "sajad",
+    "description": "تفصيل سجاد على جميع المقاسات تركيب سجاد تفصيل ديوانيات مساند ديكور تفصيل نقشات على سجاد",
+    "image": "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032773245_0_zjanw.jpg",
+    "images": [
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032773245_0_zjanw.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032776628_1_kidzi.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032779165_2_hnplu.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032782033_3_43fvp.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032784598_4_a7gwr.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032787161_5_qwfb5.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032789722_6_9iybg.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032792284_7_emj65.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032795241_8_af38r.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032798428_9_6oxcz.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032801057_10_9pxhq.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032803835_11_q1pjf.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032806476_12_zw4uj.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032808761_13_kwquv.jpg",
+      "https://raw.githubusercontent.com/altraaz/altraaz.github.io/main/images/product_1798032811223_14_o16u0.jpg"
+    ]
   }
 ]
